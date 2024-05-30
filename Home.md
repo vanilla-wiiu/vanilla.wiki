@@ -1,0 +1,1 @@
+Welcome to the Vanilla wiki! I am primarily setting this up so people can report their findings with various Wi-Fi hardware, but there may be more use for this in the future.

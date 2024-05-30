@@ -9,3 +9,4 @@
 | Realtek          | RTL8812AU        | ❌ Not Working       | May be fixable with [this modified driver](https://github.com/rolandoislas/rtl8812AU) |
 | Realtek          | RTL8821AU        | ❌ Not Working       | May be fixable with [this modified driver](https://github.com/rolandoislas/rtl8812AU) |
 | Realtek          | RTL8822C         | ✅ [Working](/vanilla-wiiu/vanilla/issues/2) | Used in the Steam Deck |
+| Realtek          | RTL8822CE        | ✅ Working           | Used in HP Chromebook 14A |

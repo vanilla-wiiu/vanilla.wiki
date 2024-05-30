@@ -5,4 +5,7 @@
 | Intel            | AC 7265          | ✅ Working           | |
 | Qualcomm         | QCNFA765         | ✅ Working           | |
 | Ralink           | RT5572           | ✅ Working           | |
+| Realtek          | RTL8811AU        | ❌ Not Working       | May be fixable with [this modified driver](https://github.com/rolandoislas/rtl8812AU) |
+| Realtek          | RTL8812AU        | ❌ Not Working       | May be fixable with [this modified driver](https://github.com/rolandoislas/rtl8812AU) |
+| Realtek          | RTL8821AU        | ❌ Not Working       | May be fixable with [this modified driver](https://github.com/rolandoislas/rtl8812AU) |
 | Realtek          | RTL8822C         | ✅ [Working](/vanilla-wiiu/vanilla/issues/2) | Used in the Steam Deck |

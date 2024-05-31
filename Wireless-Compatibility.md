@@ -6,6 +6,7 @@
 | Intel            | AC 3168          | ✅ Working           | |
 | Intel            | AC 7265          | ✅ Working           | |
 | Intel            | AC 8260          | ✅ [Working](/vanilla-wiiu/vanilla/issues/4) | |
+| MediaTek         | MT7921           | ⚠️ [Partially working](/vanilla-wiiu/vanilla/issues/4) | Connection and input works, audio and video output doesn't |
 | Qualcomm         | QCNFA765         | ✅ Working           | |
 | Qualcomm         | QCA6174          | ⚠️ [Partially working](/vanilla-wiiu/vanilla/issues/4) | Connection and input works, audio and video output doesn't |
 | Ralink           | RT5572           | ✅ Working           | |
@@ -14,4 +15,3 @@
 | Realtek          | RTL8821AU        | ❌ Not Working       | May be fixable with [this modified driver](https://github.com/rolandoislas/rtl8812AU) |
 | Realtek          | RTL8822C         | ✅ [Working](/vanilla-wiiu/vanilla/issues/2) | Used in the Steam Deck |
 | Realtek          | RTL8822CE        | ✅ Working           | Used in HP Chromebook 14A |
-| MediaTek         | MT7921           | ⚠️ [Partially working](/vanilla-wiiu/vanilla/issues/4) | Connection and input works, audio and video output doesn't |

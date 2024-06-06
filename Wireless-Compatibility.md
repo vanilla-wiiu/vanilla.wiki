@@ -7,7 +7,7 @@
 | Intel            | AC 7265          | ✅ Working           | |
 | Intel            | AC 8260          | ✅ [Working](/vanilla-wiiu/vanilla/issues/4) | |
 | Intel            | AX200            | ✅ [Working](/vanilla-wiiu/vanilla/issues/6) | |
-| MediaTek         | MT76x0           | ✅ [Working](/vanilla-wiiu/vanilla/issues/7) |
+| MediaTek         | MT76x0           | ✅ [Working](/vanilla-wiiu/vanilla/issues/7) | Used in TP-Link Archer T2UH AC600 |
 | MediaTek         | MT7921           | ⚠️ [Partially working](/vanilla-wiiu/vanilla/issues/4) | Connection and input works, audio and video output doesn't |
 | Qualcomm         | QCNFA765         | ✅ Working           | |
 | Qualcomm         | QCA6174          | ⚠️ [Partially working](/vanilla-wiiu/vanilla/issues/4) | Connection and input works, audio and video output doesn't |

@@ -9,8 +9,9 @@
 | Intel            | AX200            | ✅ [Working](/vanilla-wiiu/vanilla/issues/6) | |
 | MediaTek         | MT76x0           | ✅ [Working](/vanilla-wiiu/vanilla/issues/7) | Used in TP-Link Archer T2UH AC600 |
 | MediaTek         | MT7921           | ⚠️ [Partially working](/vanilla-wiiu/vanilla/issues/4) | Connection and input works, audio and video output doesn't |
-| Qualcomm         | QCNFA765         | ✅ Working           | |
 | Qualcomm         | QCA6174          | ⚠️ [Partially working](/vanilla-wiiu/vanilla/issues/4) | Connection and input works, audio and video output doesn't |
+| Qualcomm         | QCA9377          | ⚠️ [Partially working](/vanilla-wiiu/vanilla/issues/8) | Same as above, but disconnects after ~45 seconds |
+| Qualcomm         | QCNFA765         | ✅ Working           | |
 | Ralink           | RT5572           | ✅ Working           | Used in TP-Link TL-WDN3200 |
 | Realtek          | RTL8811AU        | ❌ Not Working       | May be fixable with [this modified driver](https://github.com/rolandoislas/rtl8812AU) |
 | Realtek          | RTL8812AU        | ❌ Not Working       | May be fixable with [this modified driver](https://github.com/rolandoislas/rtl8812AU) |

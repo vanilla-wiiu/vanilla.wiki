@@ -1,8 +1,14 @@
+✅ **Working** -- Semi-complete functionality, no/minor issues
+
+⚠️ **Partially working** -- Unplayable, but can connect, and some Wii U interfacing works
+
+❌ **Not Working** -- Most core functionality broken
+
 | Manufacturer     | Chipset          | Status               | Notes |
 | ---------------- |------------------|----------------------|-------|
+| Broadcom         | BCM4350          | ❌ [Not Working](/vanilla-wiiu/vanilla/issues/4) | Used in the Dell DW1820A card |
 | Broadcom         | BCM4356          | ❌ [Not Working](/vanilla-wiiu/vanilla/issues/2) | Used in Nintendo Switch |
 | Broadcom         | BCM4378          | ❌ Not Working       | Used in all Macs with M1 chipset |
-| Broadcom         | BCM4350          | ❌ [Not Working](/vanilla-wiiu/vanilla/issues/4) | Used in the Dell DW1820A card |
 | Intel            | AC 3168          | ✅ Working           | |
 | Intel            | AC 7265          | ✅ Working           | |
 | Intel            | AC 8260          | ✅ [Working](/vanilla-wiiu/vanilla/issues/4) | |
@@ -16,6 +22,7 @@
 | Realtek          | RTL8811AU        | ❌ Not Working       | May be fixable with [this modified driver](https://github.com/rolandoislas/rtl8812AU) |
 | Realtek          | RTL8812AU        | ❌ Not Working       | May be fixable with [this modified driver](https://github.com/rolandoislas/rtl8812AU) |
 | Realtek          | RTL8821AU        | ❌ Not Working       | May be fixable with [this modified driver](https://github.com/rolandoislas/rtl8812AU) |
+| Realtek          | RTL8821CE        | ⚠️ [Partially working](/vanilla-wiiu/vanilla/issues/11)       | May be fixable with [this modified driver](https://github.com/rolandoislas/rtl8812AU) |
 | Realtek          | RTL8822BE        | ✅ [Working](/vanilla-wiiu/vanilla/issues/6) |  |
 | Realtek          | RTL8822C         | ✅ [Working](/vanilla-wiiu/vanilla/issues/2) | Used in the Steam Deck |
 | Realtek          | RTL8822CE        | ✅ Working           | Used in HP Chromebook 14A |

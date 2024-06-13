@@ -6,10 +6,10 @@
 
 | Manufacturer     | Chipset          | Status               | Notes |
 | ---------------- |------------------|----------------------|-------|
+| Broadcom         | BCM4324          | ❌ [Not Working](/vanilla-wiiu/vanilla/issues/13#issuecomment-2166912779)       | |
 | Broadcom         | BCM4350          | ❌ [Not Working](/vanilla-wiiu/vanilla/issues/4) | Used in the Dell DW1820A card |
 | Broadcom         | BCM4356          | ❌ [Not Working](/vanilla-wiiu/vanilla/issues/2) | Used in Nintendo Switch |
 | Broadcom         | BCM4378          | ❌ Not Working       | Used in all Macs with M1 chipset |
-| Broadcom         | BCM43241          | ❌ [Not Working](/vanilla-wiiu/vanilla/issues/13#issuecomment-2166912779)       | |
 | Intel            | AC 3168          | ✅ Working           | |
 | Intel            | AC 7265          | ✅ Working           | |
 | Intel            | AC 8260          | ✅ [Working](/vanilla-wiiu/vanilla/issues/4) | |

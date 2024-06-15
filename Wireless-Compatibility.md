@@ -6,27 +6,27 @@
 
 | Manufacturer     | Chipset          | Status               | Notes |
 | ---------------- |------------------|----------------------|-------|
-| Broadcom         | BCM4324          | ❌ [Not Working](/vanilla-wiiu/vanilla/issues/13#issuecomment-2166912779)       | |
-| Broadcom         | BCM4350          | ❌ [Not Working](/vanilla-wiiu/vanilla/issues/4) | Used in the Dell DW1820A card |
-| Broadcom         | BCM4356          | ❌ [Not Working](/vanilla-wiiu/vanilla/issues/2) | Used in Nintendo Switch |
+| Broadcom         | BCM4324          | ❌ [Not Working](/vanilla-wiiu/vanilla/discussions/23#discussioncomment-9777740)       | |
+| Broadcom         | BCM4350          | ❌ [Not Working](/vanilla-wiiu/vanilla/discussions/17) | Used in the Dell DW1820A card |
+| Broadcom         | BCM4356          | ❌ [Not Working](/vanilla-wiiu/vanilla/discussions/14) | Used in Nintendo Switch |
 | Broadcom         | BCM4378          | ❌ Not Working       | Used in all Macs with M1 chipset |
 | Intel            | AC 3168          | ✅ Working           | |
 | Intel            | AC 7265          | ✅ Working           | |
-| Intel            | AC 8260          | ✅ [Working](/vanilla-wiiu/vanilla/issues/4) | |
-| Intel            | AX 200           | ✅ [Working](/vanilla-wiiu/vanilla/issues/6) | |
-| Intel            | AX 210           | ✅ [Working](/vanilla-wiiu/vanilla/issues/12) | |
-| Intel            | Advanced-N 6205  | ✅ [Working](/vanilla-wiiu/vanilla/issues/13) | |
-| MediaTek         | MT76x0           | ✅ [Working](/vanilla-wiiu/vanilla/issues/7) | Used in TP-Link Archer T2UH AC600 |
-| MediaTek         | MT7921           | ⚠️ [Partially working](/vanilla-wiiu/vanilla/issues/4) | Connection and input works, audio and video output doesn't |
+| Intel            | AC 8260          | ✅ [Working](/vanilla-wiiu/vanilla/discussions/17) | |
+| Intel            | AX 200           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/18) | |
+| Intel            | AX 210           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/22) | |
+| Intel            | Advanced-N 6205  | ✅ [Working](/vanilla-wiiu/vanilla/discussions/23) | |
+| MediaTek         | MT76x0           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/19) | Used in TP-Link Archer T2UH AC600 |
+| MediaTek         | MT7921           | ⚠️ [Partially working](/vanilla-wiiu/vanilla/discussions/17) | Connection and input works, audio and video output doesn't |
 | Qualcomm         | Atheros AR9462   | ✅ [Working](/vanilla-wiiu/vanilla/issues/29)         | |
-| Qualcomm         | QCA6174          | ⚠️ [Partially working](/vanilla-wiiu/vanilla/issues/4) | Connection and input works, audio and video output doesn't |
-| Qualcomm         | QCA9377          | ⚠️ [Partially working](/vanilla-wiiu/vanilla/issues/8) | Same as above, but disconnects after ~45 seconds |
+| Qualcomm         | QCA6174          | ⚠️ [Partially working](/vanilla-wiiu/vanilla/discussions/17) | Connection and input works, audio and video output doesn't |
+| Qualcomm         | QCA9377          | ⚠️ [Partially working](/vanilla-wiiu/vanilla/discussions/20) | Same as above, but disconnects after ~45 seconds |
 | Qualcomm         | QCNFA765         | ✅ Working           | |
 | Ralink           | RT5572           | ✅ Working           | Used in TP-Link TL-WDN3200 |
 | Realtek          | RTL8811AU        | ❌ Not Working       | May be fixable with [this modified driver](https://github.com/rolandoislas/rtl8812AU) |
 | Realtek          | RTL8812AU        | ❌ Not Working       | May be fixable with [this modified driver](https://github.com/rolandoislas/rtl8812AU) |
 | Realtek          | RTL8821AU        | ❌ Not Working       | May be fixable with [this modified driver](https://github.com/rolandoislas/rtl8812AU) |
 | Realtek          | RTL8821CE        | ⚠️ [Partially working](/vanilla-wiiu/vanilla/issues/11)       | May be fixable with [this modified driver](https://github.com/rolandoislas/rtl8812AU) |
-| Realtek          | RTL8822BE        | ✅ [Working](/vanilla-wiiu/vanilla/issues/6) |  |
-| Realtek          | RTL8822C         | ✅ [Working](/vanilla-wiiu/vanilla/issues/2) | Used in the Steam Deck |
+| Realtek          | RTL8822BE        | ✅ [Working](/vanilla-wiiu/vanilla/discussions/18) |  |
+| Realtek          | RTL8822C         | ✅ [Working](/vanilla-wiiu/vanilla/discussions/14) | Used in the Steam Deck |
 | Realtek          | RTL8822CE        | ✅ Working           | Used in HP Chromebook 14A |

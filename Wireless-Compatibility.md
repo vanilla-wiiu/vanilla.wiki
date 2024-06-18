@@ -20,7 +20,7 @@
 | MediaTek         | MT76x0           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/19) | Used in TP-Link Archer T2UH AC600 |
 | MediaTek         | MT7921           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/17) | |
 | Qualcomm         | Atheros AR9462   | ✅ [Working](/vanilla-wiiu/vanilla/issues/29)         | |
-| Qualcomm         | QCA6174          | ✅ [Working](/vanilla-wiiu/vanilla/discussions/17) | Used in the 1st Gen Surface Go |
+| Qualcomm         | QCA6174          | ⚠️ [Partially working](/vanilla-wiiu/vanilla/discussions/17) | Used in the 1st Gen Surface Go - working audio and input but no video, as below |
 | Qualcomm         | QCA9377          | ⚠️ [Partially working](/vanilla-wiiu/vanilla/discussions/20) | Same as above, but disconnects after ~45 seconds |
 | Qualcomm         | QCNFA765         | ✅ Working           | |
 | Ralink           | RT5572           | ✅ Working           | Used in TP-Link TL-WDN3200 |

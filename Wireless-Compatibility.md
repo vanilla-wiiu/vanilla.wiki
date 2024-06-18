@@ -18,9 +18,9 @@
 | Intel            | AX 210           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/22) | |
 | Intel            | Advanced-N 6205  | ✅ [Working](/vanilla-wiiu/vanilla/discussions/23) | |
 | MediaTek         | MT76x0           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/19) | Used in TP-Link Archer T2UH AC600 |
-| MediaTek         | MT7921           | ⚠️ [Partially working](/vanilla-wiiu/vanilla/discussions/17) | Connection and input works, audio and video output doesn't |
+| MediaTek         | MT7921           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/17) | |
 | Qualcomm         | Atheros AR9462   | ✅ [Working](/vanilla-wiiu/vanilla/issues/29)         | |
-| Qualcomm         | QCA6174          | ⚠️ [Partially working](/vanilla-wiiu/vanilla/discussions/17) | Connection and input works, audio and video output doesn't |
+| Qualcomm         | QCA6174          | ✅ [Working](/vanilla-wiiu/vanilla/discussions/17) | Used in the 1st Gen Surface Go |
 | Qualcomm         | QCA9377          | ⚠️ [Partially working](/vanilla-wiiu/vanilla/discussions/20) | Same as above, but disconnects after ~45 seconds |
 | Qualcomm         | QCNFA765         | ✅ Working           | |
 | Ralink           | RT5572           | ✅ Working           | Used in TP-Link TL-WDN3200 |

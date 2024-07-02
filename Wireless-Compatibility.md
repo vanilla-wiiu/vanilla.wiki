@@ -1,8 +1,8 @@
-✅ **Working** -- Semi-complete functionality, no/minor issues
+✅ **Working** -- All major communication between console and device is functional (video, audio, and input).
 
-⚠️ **Partially working** -- Unplayable, but can connect, and some Wii U interfacing works
+⚠️ **Partially Working** -- Able to sync and connect, but some or all major functionality is broken (e.g. audio works but not video).
 
-❌ **Not Working** -- Most core functionality broken
+❌ **Not Working** -- Unable to sync or connect.
 
 | Manufacturer     | Chipset          | Status               | Notes |
 | ---------------- |------------------|----------------------|-------|
@@ -21,8 +21,8 @@
 | MediaTek         | MT7921           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/17) | |
 | MediaTek         | MT7922           | ❌ [Not Working](/vanilla-wiiu/vanilla/discussions/38) | Used in ASUS ROG Ally (2023) |
 | Qualcomm         | Atheros AR9462   | ✅ [Working](/vanilla-wiiu/vanilla/discussions/30)         | |
-| Qualcomm         | QCA6174          | ⚠️ [Partially working](/vanilla-wiiu/vanilla/discussions/17) | Used in the 1st Gen Surface Go - working audio and input but no video, as below |
-| Qualcomm         | QCA9377          | ⚠️ [Partially working](/vanilla-wiiu/vanilla/discussions/20) | Same as above, but disconnects after ~45 seconds |
+| Qualcomm         | QCA6174          | ⚠️ [Partially Working](/vanilla-wiiu/vanilla/discussions/17) | Used in the 1st Gen Surface Go - working audio and input but no video, as below |
+| Qualcomm         | QCA9377          | ⚠️ [Partially Working](/vanilla-wiiu/vanilla/discussions/20) | Same as above, but disconnects after ~45 seconds |
 | Qualcomm         | QCNFA765         | ✅ Working           | |
 | Ralink           | RT5572           | ✅ Working           | Used in TP-Link TL-WDN3200 |
 | Realtek          | RTL8811AU        | ✅ Working           | Requires [this driver](https://github.com/lwfinger/rtw88) |

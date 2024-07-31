@@ -18,6 +18,7 @@
 | Intel            | AX 200           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/18) | |
 | Intel            | AX 201           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/44) | Used in gen 2 Thinkpad E14 (Intel) |
 | Intel            | AX 210           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/22) | |
+| Intel            | AX 211           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/59) | Used in Surface Pro 9 (2023) |
 | Intel            | Advanced-N 6205  | ✅ [Working](/vanilla-wiiu/vanilla/discussions/23) | |
 | Intel            | WiFi Link 5100 AGN          | ✅ Working           | |
 | MediaTek         | MT76x0           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/19) | Used in TP-Link Archer T2UH AC600 |

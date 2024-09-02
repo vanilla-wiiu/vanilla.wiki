@@ -10,6 +10,7 @@
 | Broadcom         | BCM4350          | ❌ [Not Working](/vanilla-wiiu/vanilla/discussions/17) | Used in the Dell DW1820A card |
 | Broadcom         | BCM4356          | ❌ [Not Working](/vanilla-wiiu/vanilla/discussions/14) | Used in Nintendo Switch |
 | Broadcom         | BCM4378          | ❌ Not Working       | Used in all Macs with M1 chipset |
+| Infineon         | CYW43455         | ❌ Not Working       | Used in the Raspberry Pi 5 |
 | Intel            | AC 3168          | ✅ Working           | |
 | Intel            | AC 7265          | ✅ Working           | |
 | Intel            | AC 8260          | ✅ [Working](/vanilla-wiiu/vanilla/discussions/17) | |

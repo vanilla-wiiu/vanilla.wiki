@@ -24,6 +24,7 @@
 | Intel            | Advanced-N 6205  | ✅ [Working](/vanilla-wiiu/vanilla/discussions/23) | |
 | Intel            | WiFi Link 5100 AGN          | ✅ Working           | |
 | MediaTek         | MT76x0           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/19) | Used in TP-Link Archer T2UH AC600 and TP-Link Archer T3U Plus AC1300 |
+| MediaTek         | MT7610U          | ❌ [Not Working](vanilla-wiiu/vanilla/discussions/75) | Used in ASUSTek Computer, Inc. USB-AC50 Wireless Adapter
 | MediaTek         | MT7921           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/17) | |
 | MediaTek         | MT7922           | ❌ [Not Working](/vanilla-wiiu/vanilla/discussions/38) | Used in ASUS ROG Ally (2023) |
 | Qualcomm         | Atheros AR9462   | ✅ [Working](/vanilla-wiiu/vanilla/discussions/30)         | |

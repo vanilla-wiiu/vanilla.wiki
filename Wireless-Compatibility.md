@@ -22,6 +22,7 @@
 | Intel            | AX 210           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/22) | |
 | Intel            | AX 211           | ✅ Working           | Used in Surface Pro 9 (2023) |
 | Intel            | Advanced-N 6205  | ✅ [Working](/vanilla-wiiu/vanilla/discussions/23) | |
+| Intel            | Advanced-N 6235  | ✅ Working | Used in Toshiba Satellite R945-P440
 | Intel            | WiFi Link 5100 AGN          | ✅ Working           | |
 | MediaTek         | MT76x0           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/19) | Used in TP-Link Archer T2UH AC600 and TP-Link Archer T3U Plus AC1300 |
 | MediaTek         | MT7610U          | ✅ [Working](vanilla-wiiu/vanilla/discussions/75) | Used in ASUSTek Computer, Inc. USB-AC50 Wireless Adapter

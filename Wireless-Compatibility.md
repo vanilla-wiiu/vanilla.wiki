@@ -16,7 +16,7 @@
 | Intel            | AC 7265          | ✅ Working           | |
 | Intel            | AC 8260          | ✅ [Working](/vanilla-wiiu/vanilla/discussions/17) | |
 | Intel            | AC 8265          | ✅ [Working](/vanilla-wiiu/vanilla/discussions/42) | |
-| Intel            | AC 9462          | ✅ [Working] | Used in Samsung Book (2021)
+| Intel            | AC 9462          | ✅ Working | Used in Samsung Book (2021)
 | Intel            | AC 9560          | ✅ [Working](/vanilla-wiiu/vanilla/discussions/23) | Used in Lenovo 500e Chromebook 2nd Gen |
 | Intel            | AX 200           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/18) | |
 | Intel            | AX 201           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/44) | Used in gen 2 Thinkpad E14 (Intel) |

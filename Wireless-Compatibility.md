@@ -10,6 +10,7 @@
 | Broadcom         | BCM43224         | ✅ Working           | Used in the 2011 MacBook Air |
 | Broadcom         | BCM4350          | ❌ [Not Working](/vanilla-wiiu/vanilla/discussions/17) | Used in the Dell DW1820A card |
 | Broadcom         | BCM4356          | ❌ [Not Working](/vanilla-wiiu/vanilla/discussions/14) | Used in Nintendo Switch |
+| Broadcom         | BCM4360         | ❌ Not Working           | Used in the Late 2015 MacBook Air |
 | Broadcom         | BCM4378          | ❌ Not Working       | Used in all Macs with M1 chipset |
 | Infineon         | CYW43455         | ❌ Not Working       | Used in the Raspberry Pi 5 |
 | Intel            | AC 3168          | ✅ Working           | |

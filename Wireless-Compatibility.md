@@ -15,8 +15,8 @@
 | Infineon         | CYW43455         | ❌ Not Working       | Used in the Raspberry Pi 5 |
 | Intel            | AC 3168          | ✅ Working           | |
 | Intel            | AC 7265          | ✅ Working           | |
-| Intel            | AC 8260          | ✅ [Working](/vanilla-wiiu/vanilla/discussions/17) | |
-| Intel            | AC 8265          | ✅ [Working](/vanilla-wiiu/vanilla/discussions/42) | |
+| Intel            | AC 8260          | ✅ [Working](/vanilla-wiiu/vanilla/discussions/17) | Used in thinkpad T470(s) (depending on configuration) |
+| Intel            | AC 8265          | ✅ [Working](/vanilla-wiiu/vanilla/discussions/42) | Used in thinkpad T470(s) (depending on configuration) and 480(s) |
 | Intel            | AC 9462          | ✅ Working | Used in Samsung Book (2021)
 | Intel            | AC 9560          | ✅ [Working](/vanilla-wiiu/vanilla/discussions/23) | Used in Lenovo 500e Chromebook 2nd Gen |
 | Intel            | AX 200           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/18) | |

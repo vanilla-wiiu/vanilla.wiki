@@ -31,6 +31,7 @@
 | MediaTek         | MT7921           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/17) | |
 | MediaTek         | MT7922           | ❌ [Not Working](/vanilla-wiiu/vanilla/discussions/38) | Used in ASUS ROG Ally (2023) |
 | Qualcomm         | Atheros AR9462   | ✅ [Working](/vanilla-wiiu/vanilla/discussions/30)         | |
+| Qualcomm         | QCA206X          | ✅ Working           | Used in the Steam Deck OLED |
 | Qualcomm         | QCA6174          | ⚠️ [Partially Working](/vanilla-wiiu/vanilla/discussions/17) | Used in the 1st Gen Surface Go - working audio and input but no video, as below |
 | Qualcomm         | QCA9377          | ⚠️ [Partially Working](/vanilla-wiiu/vanilla/discussions/20) | Same as above, but disconnects after ~45 seconds |
 | Qualcomm         | QCNFA765         | ✅ Working           | |

@@ -4,6 +4,7 @@
 
 | Distro/System | Information |
 | ------------- | ----------- |
+| Steam Deck (OLED) (SteamOS 3)   | Black screen by default, but can be fixed [using this guide](#steam-deck). |
 | Steam Deck (LCD) (SteamOS 3)   | Black screen by default, but can be fixed [using this guide](#steam-deck). |
 
 # Steam Deck
@@ -15,3 +16,5 @@ sudo mv /etc/NetworkManager/conf.d/wifi_backend.conf /etc/NetworkManager/conf.d/
 sudo systemctl restart NetworkManager
 ```
 * Profit??
+
+Alternatively, you can enable "Force WPA Supplicant WiFi backend" in Steam's developer options and reboot.

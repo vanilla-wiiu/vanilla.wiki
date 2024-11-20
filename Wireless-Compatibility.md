@@ -45,3 +45,4 @@
 | Realtek          | RTL8822CE        | ✅ Working           | Used in HP Chromebook 14A |
 | Realtek          | RTL8852BE        | ✅ Working           | Used in Tuf Gaming B650 Plus Wifi and TP-Link Archer TX20E |
 | Realtek          | RTL8852AE        | ✅ Working           | |
+| Realtek          | RTW8821CU        | ❌ Not Working       | | 

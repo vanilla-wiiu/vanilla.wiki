@@ -40,6 +40,7 @@
 | Realtek          | RTL8812AU        | ✅ Working           | Requires [this driver](https://github.com/lwfinger/rtw88) |
 | Realtek          | RTL8821AU        | ✅ Working           | Requires [this driver](https://github.com/lwfinger/rtw88) |
 | Realtek          | RTL8821CE        | ✅ Working           | Most likely working, though [results are currently unconfirmed](https://github.com/vanilla-wiiu/vanilla/issues/11#issuecomment-2174790085) |
+| Realtek          | RTL8821CU        | ✅ Working           |  |
 | Realtek          | RTL8822BE        | ✅ [Working](/vanilla-wiiu/vanilla/discussions/18) |  |
 | Realtek          | RTL8822C         | ✅ [Working](/vanilla-wiiu/vanilla/discussions/14) | Used in the Steam Deck |
 | Realtek          | RTL8822CE        | ✅ Working           | Used in HP Chromebook 14A |

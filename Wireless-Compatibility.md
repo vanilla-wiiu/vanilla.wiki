@@ -13,6 +13,7 @@
 | Broadcom         | BCM4360         | ❌ Not Working           | Used in the Late 2015 MacBook Air |
 | Broadcom         | BCM4378          | ❌ Not Working       | Used in all Macs with M1 chipset |
 | Infineon         | CYW43455         | ❌ Not Working       | Used in the Raspberry Pi 5 |
+| Intel            | AC 3165          | ✅ Working           | |
 | Intel            | AC 3168          | ✅ Working           | |
 | Intel            | AC 7265          | ✅ Working           | |
 | Intel            | AC 8260          | ✅ [Working](/vanilla-wiiu/vanilla/discussions/17) | Used in thinkpad T470(s) (depending on configuration) |

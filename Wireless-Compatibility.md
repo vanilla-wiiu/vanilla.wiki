@@ -8,6 +8,7 @@
 | ---------------- |------------------|----------------------|-------|
 | Broadcom         | BCM4324          | ❌ [Not Working](/vanilla-wiiu/vanilla/discussions/23#discussioncomment-9777740)       | |
 | Broadcom         | BCM43224         | ✅ Working           | Used in the 2011 MacBook Air |
+| Broadcom         | BCM43241         | ❌ Not Working       | Used in the Acer Aspire Switch 10|
 | Broadcom         | BCM4350          | ❌ [Not Working](/vanilla-wiiu/vanilla/discussions/17) | Used in the Dell DW1820A card |
 | Broadcom         | BCM4356          | ❌ [Not Working](/vanilla-wiiu/vanilla/discussions/14) | Used in Nintendo Switch |
 | Broadcom         | BCM4360         | ❌ Not Working           | Used in the Late 2015 MacBook Air |

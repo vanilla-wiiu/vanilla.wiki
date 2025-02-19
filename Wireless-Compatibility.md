@@ -1,3 +1,14 @@
+While most modern wireless hardware is theoretically capable of connecting to the Wii U, there are factors that can complicate or make this impossible.
+
+Firstly, the hardware must support **5GHz** 802.11n. It is possible for some hardware to support the 802.11n (and newer) standard, but still only support 2.4GHz. These are fundamentally incompatible with the Wii U's gamepad access point.
+
+Secondly, Wii U gamepad communication is based on a [slightly obfuscated variant](Pipe) of 802.11n. While the modifications are very minor, they require direct low-level access to implement them. If the hardware is "[SoftMAC](https://wireless.docs.kernel.org/en/latest/en/developers/documentation/glossary.html#term-SoftMAC)", then the 802.11 communication is handled by software on the CPU, giving us the full control that we need to implement the minor obfuscations. However, if the hardware is "[FullMAC](https://wireless.docs.kernel.org/en/latest/en/developers/documentation/glossary.html#term-FullMAC)", then the 802.11 communication is handled on the hardware itself, and any modifications we attempt to make will be overridden.
+
+Due to these factors, the community maintains a list of hardware that is known to work or not work, as well as steps that can make incompatible hardware work.
+
+---
+# Compatibility List
+
 ✅ **Working** -- All major communication between console and device is functional (video, audio, and input).
 
 ⚠️ **Partially Working** -- Able to sync and connect, but some or all major functionality is broken (e.g. audio works but not video).

@@ -27,7 +27,7 @@ Connecting to the Wii U as a gamepad requires obtaining low-level access to the 
 
 To solve this, Vanilla provides an **optional** script that installs a [Polkit](https://en.wikipedia.org/wiki/Polkit) rule that allows `vanilla-pipe` to run as root without password entry. Note that there are inherent security risks with allowing an executable to run as root without user intervention, and while `vanilla-pipe` doesn't do anything explicitly dangerous, we cannot make any security guarantees when doing this.
 
-In order to install the Polkit action, run the `vanilla-polkit-install.sh` script as root and follow the prompts.
+In order to install the Polkit action, run the `vanilla-polkit-install.sh` script as root and follow the prompts. (On the Steam Deck you will need to run `steamos-readonly disable` in order for the script to access the required directory).
 
 ## Uninstall
 

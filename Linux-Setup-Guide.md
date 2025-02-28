@@ -52,7 +52,8 @@ However for now, you will need to connect a compatible secondary USB wireless ad
 
 The Steam Deck by default uses `iwd` as a backend for `NetworkManager` which interferes with Vanilla. As a result, this must be switched to a `wpa_supplicant` backend.
 
-1. Enter Steam's developer options.
+1. Enter Steam's developer options (Steam > Settings > System > Enable Developer Mode)
+1. Browse to the Developer WiFi section (Steam > Settings > Developer > WiFi)
 1. Enable "Force WPA Supplicant WiFi backend"
 
 Alternatively, this can be accomplished with command line via desktop mode:

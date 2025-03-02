@@ -28,15 +28,15 @@ Due to these factors, the community maintains a list of hardware that is known t
 | Intel            | AC 3165          | ✅ Working           | |
 | Intel            | AC 3168          | ✅ Working           | |
 | Intel            | AC 7265          | ✅ Working           | |
-| Intel            | AC 8260          | ✅ [Working](/vanilla-wiiu/vanilla/discussions/17) | Used in thinkpad T470(s) (depending on configuration) |
-| Intel            | AC 8265          | ✅ [Working](/vanilla-wiiu/vanilla/discussions/42) | Used in thinkpad T470(s) (depending on configuration) and T480(s) |
+| Intel            | AC 8260          | ✅ [Working](/vanilla-wiiu/vanilla/discussions/17) | Used in Thinkpad T470(s) (depending on configuration) |
+| Intel            | AC 8265          | ✅ [Working](/vanilla-wiiu/vanilla/discussions/42) | Used in Thinkpad T470(s) (depending on configuration), Thinkpad X280 and T480(s) |
 | Intel            | AC 9462          | ✅ Working | Used in Samsung Book (2021)
 | Intel            | AC 9560          | ✅ [Working](/vanilla-wiiu/vanilla/discussions/23) | Used in Lenovo 500e Chromebook 2nd Gen |
 | Intel            | AX 200           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/18) | |
 | Intel            | AX 201           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/44) | Used in gen 2 Thinkpad E14 (Intel) |
 | Intel            | AX 210           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/22) | |
 | Intel            | AX 211           | ✅ Working           | Used in Surface Pro 9 (2023) |
-| Intel            | Advanced-N 6205  | ✅ [Working](/vanilla-wiiu/vanilla/discussions/23) | |
+| Intel            | Advanced-N 6205  | ✅ [Working](/vanilla-wiiu/vanilla/discussions/23) | Used in Thinkpad T430 |
 | Intel            | Advanced-N 6235  | ✅ Working | Used in Toshiba Satellite R945-P440
 | Intel            | WiFi Link 5100 AGN          | ✅ Working           | |
 | MediaTek         | MT76x0           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/19) | Used in TP-Link Archer T2UH AC600 and TP-Link Archer T3U Plus AC1300 |

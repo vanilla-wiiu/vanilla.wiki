@@ -34,7 +34,7 @@ Due to these factors, the community maintains a list of hardware that is known t
 | Intel            | AC 9560          | ✅ [Working](/vanilla-wiiu/vanilla/discussions/23) | Used in Lenovo 500e Chromebook 2nd Gen |
 | Intel            | AX 200           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/18) | |
 | Intel            | AX 201           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/44) | Used in gen 2 Thinkpad E14 (Intel) |
-| Intel            | AX 210           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/22) | |
+| Intel            | AX 210           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/22) | Used in Samsung Book Pro (2021)
 | Intel            | AX 211           | ✅ Working           | Used in Surface Pro 9 (2023) |
 | Intel            | Advanced-N 6205  | ✅ [Working](/vanilla-wiiu/vanilla/discussions/23) | Used in Thinkpad T430 |
 | Intel            | Advanced-N 6235  | ✅ Working | Used in Toshiba Satellite R945-P440

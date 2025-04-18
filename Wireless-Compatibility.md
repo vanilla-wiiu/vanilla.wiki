@@ -59,4 +59,4 @@ Due to these factors, the community maintains a list of hardware that is known t
 | Realtek          | RTL8822CE        | ✅ Working           | Used in HP Chromebook 14A |
 | Realtek          | RTL8852BE        | ✅ Working           | Used in Tuf Gaming B650 Plus Wifi and TP-Link Archer TX20E |
 | Realtek          | RTL8852AE        | ✅ Working           | |
-| Realtek          | RTW8821CU        | ❌ Not Working       | | 
+| Realtek          | RTW8821CU        | ✅ Working           | | Used in TP-Link Archer T600UB Nano

@@ -2,7 +2,7 @@ While most modern wireless hardware is theoretically capable of connecting to th
 
 Firstly, the hardware must support **5GHz** 802.11n. It is possible for some hardware to support the 802.11n (and newer) standard, but still only support 2.4GHz. These are fundamentally incompatible with the Wii U's gamepad access point.
 
-Secondly, Wii U gamepad communication is based on a [slightly obfuscated variant](Pipe) of 802.11n. While the modifications are very minor, they require direct low-level access to implement them. If the hardware is "[SoftMAC](https://wireless.docs.kernel.org/en/latest/en/developers/documentation/glossary.html#term-SoftMAC)", then the 802.11 communication is handled by software on the CPU, giving us the full control that we need to implement the minor obfuscations. However, if the hardware is "[FullMAC](https://wireless.docs.kernel.org/en/latest/en/developers/documentation/glossary.html#term-FullMAC)", then the 802.11 communication is handled on the hardware itself, and any modifications we attempt to make will be overridden.
+Secondly, Wii U gamepad communication is based on a [slightly obfuscated variant](Pipe) of 802.11n. While the modifications are very minor, they require direct low-level access to implement them. If the hardware is "[SoftMAC](https://wireless.docs.kernel.org/en/latest/en/developers/documentation/glossary.html#term-SoftMAC)", then the 802.11 communication is handled by software on the CPU, giving us the full control that we need to implement the minor obfuscations. However, if the hardware is "[FullMAC](https://wireless.docs.kernel.org/en/latest/en/developers/documentation/glossary.html#term-FullMAC)", then the 802.11 communication is handled on the hardware itself, and any modifications we attempt to make will be overridden without modification to the firmware.
 
 Due to these factors, the community maintains a list of hardware that is known to work or not work, as well as steps that can make incompatible hardware work.
 
@@ -22,7 +22,7 @@ Due to these factors, the community maintains a list of hardware that is known t
 | Broadcom         | BCM43241         | ❌ Not Working       | Used in the Acer Aspire Switch 10|
 | Broadcom         | BCM4331          | ❌ Not Working       | Used in 2011 MacBook Pro |
 | Broadcom         | BCM4350          | ❌ [Not Working](/vanilla-wiiu/vanilla/discussions/17) | Used in the Dell DW1820A card |
-| Broadcom         | BCM4356          | ❌ [Not Working](/vanilla-wiiu/vanilla/discussions/14) | Used in Nintendo Switch |
+| Broadcom         | BCM4356          | ✅ Working | Requires [these patches](https://github.com/vanilla-wiiu/nexmon) - Used in Nintendo Switch |
 | Broadcom         | BCM4360         | ❌ Not Working           | Used in the Late 2015 MacBook Air |
 | Broadcom         | BCM4378          | ❌ Not Working       | Used in all Macs with M1 chipset |
 | Infineon         | CYW43455         | ❌ Not Working       | Used in the Raspberry Pi 5 |

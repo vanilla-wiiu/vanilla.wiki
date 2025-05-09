@@ -44,9 +44,7 @@ While Vanilla is technically capable of running on Raspberry Pis, Pis frequently
 
 # Nintendo Switch
 
-Similarly to the Raspberry Pi, the Nintendo Switch uses an embedded FullMAC Broadcom wireless adapter which is incapable of connecting to a Wii U on its own. Since the Switch is a significant target device, there are efforts underway to reverse engineer the firmware of this Broadcom adapter which may allow it to connect directly to the Wii U in the near future.
-
-However for now, you will need to connect a compatible secondary USB wireless adapter in order to facilitate a connection.
+Similarly to the Raspberry Pi, the Nintendo Switch uses an embedded FullMAC Broadcom wireless adapter which is incapable of connecting to a Wii U on its own in the stock firmware. However, since the Switch is a significant target device, there are now firmware patches for its wireless adapter (BCM4356) you can install to run Vanilla without a secondary USB wireless adapter. The patches and their installation instructions are located [here](https://github.com/vanilla-wiiu/nexmon). The installation process can be complex, so a compatible secondary USB wireless adapter can still be used to facilitate a connection.
 
 # Steam Deck
 

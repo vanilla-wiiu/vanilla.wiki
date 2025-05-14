@@ -4,19 +4,13 @@ For the most part, any modern Linux PC should be able to run Vanilla out of the 
 
 The following are notes on specific platforms/situations that should be taken into account:
 
-# Full Screen
+# Windowed Mode
 
-For touch-based devices, you will almost certainly want to run Vanilla in full screen. This is possible by running it with the `-f` parameter. For example:
+By default, Vanilla starts in full screen for the best experience on touch-based devices with limited input. If you're on a desktop computer or a developer, you may prefer running in windowed mode. This can be done by running with the `-w` parameter. For example:
 
 ```
-./vanilla-pi -f
+./vanilla-pi -w
 ```
-
-If you're adding Vanilla to Steam, this parameter can be added as a launch option like so:
-
-<p align="center">
-<img src="https://github.com/user-attachments/assets/55c7c435-b0d1-4d1d-99e5-a50387098f03">
-</p>
 
 # Skipping the sudo/root/administrator prompt when syncing or connecting to a console
 

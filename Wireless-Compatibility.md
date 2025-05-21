@@ -31,7 +31,7 @@ Due to these factors, the community maintains a list of hardware that is known t
 | Intel            | AC 7265          | ✅ Working           | |
 | Intel            | AC 8260          | ✅ [Working](/vanilla-wiiu/vanilla/discussions/17) | Used in Thinkpad T470(s) (depending on configuration) |
 | Intel            | AC 8265          | ✅ [Working](/vanilla-wiiu/vanilla/discussions/42) | Used in Thinkpad T470(s) (depending on configuration), Thinkpad X280 and T480(s) |
-| Intel            | AC 9260          | ⚠️ Should in theory work |
+| Intel            | AC 9260          | ✅ Working | Should in theory work |
 | Intel            | AC 9462          | ✅ Working | Used in Samsung Book (2021)
 | Intel            | AC 9560          | ✅ [Working](/vanilla-wiiu/vanilla/discussions/23) | Used in Lenovo 500e Chromebook 2nd Gen |
 | Intel            | AX 200           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/18) | |
@@ -55,7 +55,7 @@ Due to these factors, the community maintains a list of hardware that is known t
 | Realtek          | RTL8811AU        | ✅ Working           | Requires [this driver](https://github.com/lwfinger/rtw88) |
 | Realtek          | RTL8812AU        | ✅ Working           | Requires [this driver](https://github.com/lwfinger/rtw88) |
 | Realtek          | RTL8821AU        | ✅ Working           | Requires [this driver](https://github.com/lwfinger/rtw88) |
-| Realtek          | RTL8821CE        | ✅ Working           | Most likely working, though [results are currently unconfirmed](https://github.com/vanilla-wiiu/vanilla/issues/11#issuecomment-2174790085). Card has numerous issues on Linux. Used in many HP devices. |
+| Realtek          | RTL8821CE        | ✅ Working           | Most likely working, though [results are currently unconfirmed](https://github.com/vanilla-wiiu/vanilla/issues/11#issuecomment-2174790085). Used in many HP devices. |
 | Realtek          | RTL8821CU        | ✅ Working           |  |
 | Realtek          | RTL8822BE        | ✅ [Working](/vanilla-wiiu/vanilla/discussions/18) |  |
 | Realtek          | RTL8822C         | ✅ [Working](/vanilla-wiiu/vanilla/discussions/14) | Used in the Steam Deck |

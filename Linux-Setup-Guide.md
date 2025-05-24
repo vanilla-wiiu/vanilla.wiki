@@ -42,15 +42,4 @@ Similarly to the Raspberry Pi, the Nintendo Switch uses an embedded FullMAC Broa
 
 # Steam Deck
 
-The Steam Deck by default uses `iwd` as a backend for `NetworkManager` which interferes with Vanilla. As a result, this must be switched to a `wpa_supplicant` backend.
-
-1. Enter Steam's developer options (Steam > Settings > System > Enable Developer Mode)
-1. Browse to the Developer WiFi section (Steam > Settings > Developer > WiFi)
-1. Enable "Force WPA Supplicant WiFi backend"
-
-Alternatively, this can be accomplished with command line via desktop mode:
-
-```
-sudo mv /etc/NetworkManager/conf.d/wifi_backend.conf /etc/NetworkManager/conf.d/wifi_backend.conf.bak 
-sudo systemctl restart NetworkManager
-```
+The Steam Deck has [its own dedicated page](https://github.com/vanilla-wiiu/vanilla/wiki/Steam-Deck) on this wiki for further details about setting it up.

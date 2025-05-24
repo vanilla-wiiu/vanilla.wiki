@@ -40,7 +40,7 @@ Note that the SteamOS system is effectively reset upon update, so these files wi
 1. Download Vanilla for x86_64 Linux from the [Releases](https://github.com/vanilla-wiiu/vanilla/releases/tag/continuous) section of this repository.
 1. Extract the files to a folder somewhere. It is recommended you extract them somewhere within your home folder (`/home/deck`) so you have full permissions to it and it doesn't get wiped from your system upon update. For the remainder of this guide, it will be assumed you extracted the files to a folder called `/home/deck/vanilla`.
 
-# Skip password prompt with Polkit (optional)
+## Skip password prompt with Polkit (optional)
 
 Vanilla requires some low-level access to your system's wireless hardware to connect to the Wii U. This requires a small portion of it to run as root/superuser. Ordinarily, Vanilla will prompt the user for the root password when necessary, however this can be inconvenient, especially on a device without a keyboard like the Steam Deck.
 

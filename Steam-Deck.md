@@ -4,13 +4,35 @@ The Steam Deck, as essentially a portable Linux PC with a tablet form factor, is
 
 ## Force WPA Supplicant Backend (Required)
 
-Vanilla needs to be able to acquire direct access to the Wi-Fi hardware to connect to the Wii U. By default, SteamOS utilizes `iwd` as its Wi-Fi backend, which interferes with Vanilla's inability to do this. As such, you need to switch the backend back to `wpa_supplicant`.
+Vanilla needs to be able to acquire direct access to the Wi-Fi hardware to connect to the Wii U. By default, SteamOS utilizes `iwd` as its Wi-Fi backend, which interferes with Vanilla's inability to do this. As such, you need to disable certain system configuration files to revert the system back to `wpa_supplicant`. They are considered protected system files so renaming them requires elevated permissions.
 
-1. Enable "Developer Mode" by pressing the "STEAM" button, selecting "Settings", selecting "System", and setting "Enable Developer Mode" on.
-1. A "Developer" section will now be available in the list on the left. Select it.
-1. Scroll down to the "WIFI" section and turn "Force WPA Supplicant WiFi backend" on.
+1. Open a Terminal (Konsole).
+1. If you've never used `sudo` on the Steam Deck, you may need to set a password by entering the following command into the terminal:
+   ```
+   passwd
+   ```
+1. By default, the Steam Deck's system files are read-only. You will need to enable write access to do this by using the following command:
+   ```
+   sudo steamos-readonly disable
+   ```
+   Enter the password you set above when prompted.
+1. Enter the following commands:
+   ```
+   sudo mv /etc/NetworkManager/conf.d/wifi_backend.conf /etc/NetworkManager/conf.d/wifi_backend.conf.bak
+   sudo mv /usr/lib/NetworkManager/conf.d/10-steamos-defaults.conf /usr/lib/NetworkManager/conf.d/10-steamos-defaults.conf.bak
+   sudo systemctl restart NetworkManager
+   ```
+   Your internet connection will briefly reset, but once it restores you should be able to proceed to the next step.
 
-Note that there is an issue described underneath the setting that can occur when toggling this on, hence why the Steam Deck disables it by default. As such, you may want to toggle it back off when not using Vanilla.
+Note that there are minor issues that can occur when disabling `iwd` on the Steam Deck, hence why it is enabled by default. As such, you may want to toggle it back off when not using Vanilla. To do so, use the following commands:
+
+   ```
+   sudo mv /etc/NetworkManager/conf.d/wifi_backend.conf.bak /etc/NetworkManager/conf.d/wifi_backend.conf
+   sudo mv /usr/lib/NetworkManager/conf.d/10-steamos-defaults.conf.bak /usr/lib/NetworkManager/conf.d/10-steamos-defaults.conf
+   sudo systemctl restart NetworkManager   
+   ```
+
+Note that the SteamOS system is effectively reset upon update, so these files will be restored every update and you will need to repeat this process again for Vanilla to work correctly.
 
 ## Installation
 
@@ -24,16 +46,8 @@ Vanilla requires some low-level access to your system's wireless hardware to con
 
 As such, a Polkit rule is provided which will tell SteamOS to always allow running `vanilla-pipe` as root without needing to enter a password. Note that there are **inherent security risks** with allowing an executable to run as root without user intervention, and while vanilla-pipe doesn't do anything explicitly dangerous, we cannot make any security guarantees when doing this.
 
-1. Open a Terminal (Konsole).
-1. If you've never used `sudo` on the Steam Deck, you may need to set a password by entering the following command into the terminal:
-   ```
-   passwd
-   ```
-1. By default, the Steam Deck's system files are read-only. You will need to enable write access to do this by using the following command:
-   ```
-   sudo steamos-readonly disable
-   ```
-   Enter the password you set above when prompted.
+**This section assumes you've set the `passwd` and disabled read-only as described in the "force WPA Supplicant backend" secetion.**
+
 1. `cd` to the `bin` folder of the extracted Vanilla files like so:
    ```
    cd /home/deck/vanilla/bin
@@ -51,7 +65,7 @@ As such, a Polkit rule is provided which will tell SteamOS to always allow runni
 
 If there are no errors, Vanilla should now be able to run without needing to enter a password.
 
-Note that the SteamOS system is effectively reset upon update, so every time you update, you'll need to disable read-only and run the script again. Additionally, if you ever move the extracted Vanilla files elsewhere, you'll need to run the script again because it uses an absolute path to `vanilla-pipe`.
+Note that the SteamOS system is effectively reset upon update, so every time you update, you'll need to disable read-only and run the script to reinstall the files again. Additionally, if you ever move the extracted Vanilla files elsewhere, you'll need to run the script again because it uses an absolute path to `vanilla-pipe`.
 
 ### Uninstall
 

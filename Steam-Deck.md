@@ -21,6 +21,7 @@ Vanilla needs to be able to acquire direct access to the Wi-Fi hardware to conne
    sudo mv /etc/NetworkManager/conf.d/wifi_backend.conf /etc/NetworkManager/conf.d/wifi_backend.conf.bak
    sudo mv /usr/lib/NetworkManager/conf.d/10-steamos-defaults.conf /usr/lib/NetworkManager/conf.d/10-steamos-defaults.conf.bak
    sudo systemctl restart NetworkManager
+   sudo killall iwd
    ```
    Your internet connection will briefly reset, but once it restores you should be able to proceed to the next step.
 

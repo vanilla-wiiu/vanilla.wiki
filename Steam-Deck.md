@@ -79,15 +79,9 @@ If for some reason you want to undo the Polkit rule installation, you can do so 
 
 # Running
 
-## Desktop Mode
+While it is possible to just open `bin/vanilla-pi` to run Vanilla, you may wish to add it to Steam for easier access. This section covers this process, as well as some downsides you may encounter if you do so.
 
-It is possible to run Vanilla in Desktop Mode by simply opening `bin/vanilla-pi`. It should function fully, however the Steam Deck controller appears to exhibit a small amount of latency in desktop mode making it somewhat suboptimal.
-
-## Gaming Mode
-
-Running Vanilla in Gaming Mode is generally recommended, however there are some limitations that will be addressed later on.
-
-### Setup
+## Adding Vanilla to Steam
 
 1. While in Desktop Mode, open Steam.
 1. In the bottom-left corner, click "Add a Game".
@@ -96,13 +90,13 @@ Running Vanilla in Gaming Mode is generally recommended, however there are some 
 1. Browse to the location of `vanilla-pi` (e.g. `/home/deck/vanilla/bin/vanilla-pi`). You may need to set the "Filter:" from "Applications" to "All Files".
 1. After selecting `vanilla-pi`, click the "Add Selected Programs" button.
 
-Vanilla will now be available in your Gaming Mode library under the "NON-STEAM" section. You can return to Gaming Mode by clicking the "Return to Gaming Mode" button on the desktop.
+Vanilla will now be available in your Gaming Mode library under the "NON-STEAM" section. You can return to Gaming Mode from Desktop Mode by clicking the "Return to Gaming Mode" button on the desktop.
 
-### Configuring the Home button
+## Configuring the Home button
 
-The Wii U makes extensive use of its "Home" button, however there is no direct analog on the Steam Deck (the closest thing is the "STEAM" button, which will be mapped correctly in Desktop Mode, but is reserved in Gaming Mode).
+The Wii U makes extensive use of its "Home" button, however there is no direct analog on the Steam Deck. When not using Steam (i.e. launching `bin/vanilla-pi` directly), the STEAM button will be mapped to the Home button, however when using Steam, it is reserved for the Steam Deck's main menu.
 
-As such, to use the Home button in Vanilla, it is recommended to map its keyboard key to one of the additional Back Grip buttons.
+As such, to use the Home button in Vanilla while using Steam/Gaming Mode, it is recommended to map its keyboard key to one of the additional Back Grip buttons.
 
 1. Select Vanilla in your library.
 1. Towards the right, there should be a button with a game controller icon on it. Press it to enter "Controller Settings".
@@ -117,11 +111,13 @@ As such, to use the Home button in Vanilla, it is recommended to map its keyboar
 | F5            | Start/Stop Video Recording             |
 | F12           | Take Screenshot                        |
 
-### Gyroscope
+## Gyroscope
 
-Currently, the gyroscope on the Steam Deck can only be accessed with Vanilla in Desktop Mode. This is because Vanilla natively supports the Steam Deck's gyroscope functionality via SDL, but in Gaming Mode, the gyroscope is only provided through emulation (as either joystick or mouse input).
+Vanilla can utilize the gyroscopes on the Steam Deck, however due to limitations in the Steam Deck's design, enabling them can be tricky.
 
-This is a known issue. If you want it to be solved, it would be best to let Valve know on the appropriate GitHub issue: [ValveSoftware/steam-for-linux#8677](https://github.com/ValveSoftware/steam-for-linux/issues/8677)
+When using Steam/Gaming Mode, the gyroscopes are mandatorily remapped to either the mouse, a joystick, or nothing. This prevents Vanilla from using the gyroscope directly, and therefore the only way to get gyroscope access is to bypass Steam completely, and run `bin/vanilla-pi` directly. This is a known issue that can be tracked on their own GitHub issues: [ValveSoftware/steam-for-linux#8677](https://github.com/ValveSoftware/steam-for-linux/issues/8677) and [ValveSoftware/steam-for-linux#8804](https://github.com/ValveSoftware/steam-for-linux/issues/8804).
+
+Additionally, you may need to compile Vanilla yourself on your Steam Deck to get access to the gyroscopes. It appears Valve maintains their own fork of SDL2 (which Vanilla uses for controller input) with custom code to initialize the Steam Deck's gyroscope, and their patches don't appear to be publicly available, so our release build can't utilize them. Therefore, the only solution is for you to compile Vanilla yourself with the fork of SDL2 that ships with your Steam Deck.
 
 # Usage
 

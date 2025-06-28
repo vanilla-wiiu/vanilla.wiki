@@ -115,11 +115,13 @@ As such, to use the Home button in Vanilla while using Steam/Gaming Mode, it is 
 
 Vanilla can utilize the gyroscopes on the Steam Deck, however due to limitations in the Steam Deck's design, they're only available in some circumstances.
 
-When using Steam/Gaming Mode, the gyroscopes are mandatorily remapped to either the mouse, a joystick, or nothing. This prevents Vanilla from using the gyroscope directly, so the only way to get gyroscope access is to bypass Steam completely, and run `bin/vanilla-pi` directly in Desktop Mode.
+When using Steam/Gaming Mode, the gyroscopes are mandatorily remapped to either the mouse, a joystick, or nothing. This prevents Vanilla from accessing the gyroscope directly despite its native support for them. This is a known issue that can be tracked on their own GitHub issues: [ValveSoftware/steam-for-linux#8677](https://github.com/ValveSoftware/steam-for-linux/issues/8677) and [ValveSoftware/steam-for-linux#8804](https://github.com/ValveSoftware/steam-for-linux/issues/8804).
 
-Additionally, you MUST close Steam entirely to make the gyroscopes available (it will automatically run in the background by default) by tapping the Steam icon in the bottom right and selecting "Exit Steam" from the popup menu.
+As a result, the only way to get gyroscope access is to **bypass Steam completely**, and run `bin/vanilla-pi` directly in **Desktop Mode**.
 
-This is a known issue that can be tracked on their own GitHub issues: [ValveSoftware/steam-for-linux#8677](https://github.com/ValveSoftware/steam-for-linux/issues/8677) and [ValveSoftware/steam-for-linux#8804](https://github.com/ValveSoftware/steam-for-linux/issues/8804).
+Additionally, you **MUST close Steam entirely** to make the gyroscopes available (it will automatically run in the background by default) by tapping the Steam icon in the bottom right and selecting "Exit Steam" from the popup menu.
+
+This does mean you will unfortunately not be able to map the back grip buttons since Steam Input will be unavailable, however without Steam open, the "STEAM" button will correctly behave like the gamepad's "Home" button so it's less important anyway.
 
 # Usage
 

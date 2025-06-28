@@ -113,11 +113,13 @@ As such, to use the Home button in Vanilla while using Steam/Gaming Mode, it is 
 
 ## Gyroscope
 
-Vanilla can utilize the gyroscopes on the Steam Deck, however due to limitations in the Steam Deck's design, enabling them can be tricky.
+Vanilla can utilize the gyroscopes on the Steam Deck, however due to limitations in the Steam Deck's design, they're only available in some circumstances.
 
-When using Steam/Gaming Mode, the gyroscopes are mandatorily remapped to either the mouse, a joystick, or nothing. This prevents Vanilla from using the gyroscope directly, and therefore the only way to get gyroscope access is to bypass Steam completely, and run `bin/vanilla-pi` directly. This is a known issue that can be tracked on their own GitHub issues: [ValveSoftware/steam-for-linux#8677](https://github.com/ValveSoftware/steam-for-linux/issues/8677) and [ValveSoftware/steam-for-linux#8804](https://github.com/ValveSoftware/steam-for-linux/issues/8804).
+When using Steam/Gaming Mode, the gyroscopes are mandatorily remapped to either the mouse, a joystick, or nothing. This prevents Vanilla from using the gyroscope directly, so the only way to get gyroscope access is to bypass Steam completely, and run `bin/vanilla-pi` directly in Desktop Mode.
 
-Additionally, you may need to compile Vanilla yourself on your Steam Deck to get access to the gyroscopes. It appears Valve maintains their own fork of SDL2 (which Vanilla uses for controller input) with custom code to initialize the Steam Deck's gyroscope, and their patches don't appear to be publicly available, so our release build can't utilize them. Therefore, the only solution is for you to compile Vanilla yourself with the fork of SDL2 that ships with your Steam Deck.
+Additionally, you MUST close Steam entirely to make the gyroscopes available (it will automatically run in the background by default) by tapping the Steam icon in the bottom right and selecting "Exit Steam" from the popup menu.
+
+This is a known issue that can be tracked on their own GitHub issues: [ValveSoftware/steam-for-linux#8677](https://github.com/ValveSoftware/steam-for-linux/issues/8677) and [ValveSoftware/steam-for-linux#8804](https://github.com/ValveSoftware/steam-for-linux/issues/8804).
 
 # Usage
 

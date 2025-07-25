@@ -46,7 +46,7 @@ Note that the SteamOS system is effectively reset to defaults upon update, so th
 1. Download Vanilla for x86_64 Linux from the [Releases](https://github.com/vanilla-wiiu/vanilla/releases/tag/continuous) section of this repository.
 1. Extract the files to a folder somewhere. It is recommended you extract them somewhere within your home folder (`/home/deck`) so you have full permissions to it and it doesn't get wiped from your system upon update. For the remainder of this guide, it will be assumed you extracted the files to a folder called `/home/deck/vanilla`.
 
-## Skip password prompt with Polkit (optional but highly recommended)
+## Skip password prompt with Polkit (optional but highly recommended, and required for Gaming Mode)
 
 Vanilla requires some low-level access to your system's wireless hardware to connect to the Wii U. This requires a small portion of it to run as root/superuser. Ordinarily, Vanilla will prompt the user for the root password when necessary, however this can be inconvenient, especially on a device without a keyboard like the Steam Deck. Additionally, in Gaming Mode, the Steam Deck is unable to show the password prompt at all, causing a `-1` error to occur in Vanilla when syncing/connecting.
 
@@ -118,10 +118,10 @@ As such, to use the Home button in Vanilla while using Steam/Gaming Mode, it is 
 
 ## Gyroscope
 
-Vanilla can utilize the gyroscopes on the Steam Deck, however by default the Steam Deck assumes the game has no support for them and attempts to intercept and pass the data through to game as either joystick or mouse data. Since Vanilla supports the Steam Deck's gyroscopes natively, we need to make some modifications to ensure it has access to them.
+Vanilla can utilize the gyroscopes on the Steam Deck, however by default the Steam Deck assumes the game has no support for them and attempts to intercept and pass the data through to game as either joystick or mouse data. Since Vanilla supports the Steam Deck's gyroscopes natively, we need to make some modifications to ensure it has direct access to them.
 
-- In Desktop Mode, Vanilla is able to access the gyroscopes, but only if Steam is **COMPLETELY** closed (it will automatically run in the background by default) by tapping the Steam icon in the bottom right and selecting "Exit Steam" from the popup menu. Otherwise, Steam will reserve them and block Vanilla's access.
-- In Gaming Mode, Steam is always running, but you can change its launch options to disable Steam's interference.
+- In Desktop Mode, Vanilla is able to access the gyroscopes, but only if Steam is **COMPLETELY** closed (it will automatically run in the background by default). This can be done by tapping the Steam icon in the bottom right and selecting "Exit Steam" from the popup menu. Otherwise, Steam will reserve them and block Vanilla's access.
+- In Gaming Mode, Steam is always running, but you can disable Steam's interference by modifying Vanilla's launch options:
   1. Enter Desktop Mode.
   1. Open Steam.
   1. Browse to the Vanilla entry you made in your Library.

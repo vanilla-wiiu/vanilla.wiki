@@ -9,7 +9,7 @@ The following are notes on specific platforms/situations that should be taken in
 By default, Vanilla starts in full screen for the best experience on touch-based devices with limited input. If you're on a desktop computer or a developer, you may prefer running in windowed mode. This can be done by running with the `-w` parameter. For example:
 
 ```
-./vanilla-pi -w
+./vanilla -w
 ```
 
 # Skipping the sudo/root/administrator prompt when syncing or connecting to a console

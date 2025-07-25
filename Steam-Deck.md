@@ -84,7 +84,7 @@ If for some reason you want to undo the Polkit rule installation, you can do so 
 
 # Running
 
-While it is possible to just open `bin/vanilla-pi` to run Vanilla, you may wish to add it to Steam for easier access. This section covers this process, as well as some downsides you may encounter if you do so.
+While it is possible to just open `bin/vanilla` to run Vanilla, you may wish to add it to Steam for easier access. This section covers this process, as well as some downsides you may encounter if you do so.
 
 ## Adding Vanilla to Steam
 
@@ -92,14 +92,14 @@ While it is possible to just open `bin/vanilla-pi` to run Vanilla, you may wish 
 1. In the bottom-left corner, click "Add a Game".
 1. From the popup menu, select "Add a Non-Steam Game...".
 1. Click the "Browse" button.
-1. Browse to the location of `vanilla-pi` (e.g. `/home/deck/vanilla/bin/vanilla-pi`). You may need to set the "Filter:" from "Applications" to "All Files".
-1. After selecting `vanilla-pi`, click the "Add Selected Programs" button.
+1. Browse to the location of `vanilla` (e.g. `/home/deck/vanilla/bin/vanilla`). You may need to set the "Filter:" from "Applications" to "All Files".
+1. After selecting `vanilla`, click the "Add Selected Programs" button.
 
 Vanilla will now be available in your Gaming Mode library under the "NON-STEAM" section. You can return to Gaming Mode from Desktop Mode by clicking the "Return to Gaming Mode" button on the desktop.
 
 ## Configuring the Home button
 
-The Wii U makes extensive use of its "Home" button, however there is no direct analog on the Steam Deck. When not using Steam (i.e. launching `bin/vanilla-pi` directly), the STEAM button will be mapped to the Home button, however when using Steam, it is reserved for the Steam main menu.
+The Wii U makes extensive use of its "Home" button, however there is no direct analog on the Steam Deck. When not using Steam (i.e. launching `bin/vanilla` directly), the STEAM button will be mapped to the Home button, however when using Steam, it is reserved for the Steam main menu.
 
 As such, to use the Home button in Vanilla while using Steam/Gaming Mode, it is recommended to map its keyboard key to one of the additional Back Grip buttons.
 

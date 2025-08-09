@@ -11,34 +11,39 @@ Vanilla needs to be able to acquire direct access to the Wi-Fi hardware to conne
    ```
    passwd
    ```
-1. By default, the Steam Deck's system files are read-only. You will need to enable write access to do this by using the following command:
+1. As of SteamOS 3.7.13, Valve provides a command-line utility to change the WiFi backend from Desktop Mode.
    ```
-   sudo steamos-readonly disable
+   sudo steamos-wifi-set-backend --check # it should show up as iwd
+   sudo steamos-wifi-set-backend wpa_supplicant
    ```
    Enter the password you set above when prompted.
-1. Rename the offending config file. Depending on your version of SteamOS, the command to rename will be ***one of*** the following:
-   - `sudo mv /etc/NetworkManager/conf.d/wifi_backend.conf /etc/NetworkManager/conf.d/wifi_backend.conf.bak`
-   - `sudo mv /usr/lib/NetworkManager/conf.d/10-steamos-defaults.conf /usr/lib/NetworkManager/conf.d/10-steamos-defaults.conf.bak`
-
-   After renaming the config file, restart NetworkManager and make sure all instances of `iwd` are terminated so they don't conflict with Vanilla:
+1. After setting the WiFi backend, restart NetworkManager and make sure all instances of `iwd` are terminated so they don't conflict with Vanilla:
    ```
    sudo systemctl restart NetworkManager
-   sudo killall iwd
+   sudo systemctl stop iwd
    ```
    Your internet connection will briefly reset, but once it restores you should be able to proceed to the next step.
+   If your internet connection doesn't automatically reconnect, manually reconnect to your network from the system tray.
+
+To set your WiFi backend to `wpa_supplicant` in Gaming Mode, there exists a simple toggle in the Developer settings.
+1. Navigate to `Settings > System`, and tick `Enable Developer Mode.`
+1. Scroll to `Settings > Developer`, and tick `Force WPA Supplicant WiFi backend`. 
 
 Note that there are minor issues that can occur when disabling `iwd` on the Steam Deck, hence why it is enabled by default. As such, you may want to toggle it back off when not using Vanilla. To do so, this process can be undone using the following commands:
 
-   - Depending on your version of SteamOS, the command to restore the old config will be ***one of*** the following (corresponding to whichever you used to rename it in the first place):
-      - `sudo mv /etc/NetworkManager/conf.d/wifi_backend.conf.bak /etc/NetworkManager/conf.d/wifi_backend.conf`
-      - `sudo mv /usr/lib/NetworkManager/conf.d/10-steamos-defaults.conf.bak /usr/lib/NetworkManager/conf.d/10-steamos-defaults.conf`
+   - Reset the WiFi backend to `iwd` with the following commands:
+     ```
+     sudo steamos-wifi-set-backend iwd
+     sudo systemctl stop wpa_supplicant
+     ```
 
-   - Finally, restart NetworkManager. `iwd` should automatically be loaded.
+   - Restart NetworkManager. `iwd` should automatically be loaded.
      ```
      sudo systemctl restart NetworkManager   
      ```
+    
+   - Finally, to disable it in Gaming Mode, navigate back to `Settings > Developer`, and untick `Force WPA Supplicant WiFi backend`.
 
-Note that the SteamOS system is effectively reset to defaults upon update, so these files will be restored every update and you will need to repeat this process again for Vanilla to work correctly.
 
 ## Installation
 

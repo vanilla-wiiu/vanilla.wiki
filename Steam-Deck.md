@@ -4,7 +4,7 @@ The Steam Deck, as essentially a portable Linux PC with a tablet form factor, is
 
 ## Force WPA Supplicant Backend (Required)
 
-Vanilla needs to be able to acquire direct access to the Wi-Fi hardware to connect to the Wii U. By default, SteamOS utilizes `iwd` as its Wi-Fi backend, which interferes with Vanilla's inability to do this. As such, you need to disable certain system configuration files to revert the system back to `wpa_supplicant`. They are considered protected system files so renaming them requires elevated permissions.
+Vanilla needs to be able to acquire direct access to the Wi-Fi hardware to connect to the Wii U. By default, SteamOS utilizes `iwd` as its Wi-Fi backend, which interferes with Vanilla's ability to do this. As such, you need to disable certain system configuration files to revert the system back to `wpa_supplicant`. They are considered protected system files so renaming them requires elevated permissions.
 
 1. Open a Terminal (Konsole).
 1. If you've never used `sudo` on the Steam Deck, you may need to set a password by entering the following command into the terminal:

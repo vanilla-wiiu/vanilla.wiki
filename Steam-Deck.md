@@ -2,44 +2,6 @@ The Steam Deck, as essentially a portable Linux PC with a tablet form factor, is
 
 # Getting Started
 
-## Force WPA Supplicant Backend (Required)
-
-Vanilla needs to be able to acquire direct access to the Wi-Fi hardware to connect to the Wii U. By default, SteamOS utilizes `iwd` as its Wi-Fi backend, which interferes with Vanilla's ability to do this. As such, you need to disable certain system configuration files to revert the system back to `wpa_supplicant`. They are considered protected system files so renaming them requires elevated permissions.
-
-1. Open a Terminal (Konsole).
-1. If you've never used `sudo` on the Steam Deck, you may need to set a password by entering the following command into the terminal:
-   ```
-   passwd
-   ```
-1. By default, the Steam Deck's system files are read-only. You will need to enable write access to do this by using the following command:
-   ```
-   sudo steamos-readonly disable
-   ```
-   Enter the password you set above when prompted.
-1. Rename the offending config file. Depending on your version of SteamOS, the command to rename will be ***one of*** the following:
-   - `sudo mv /etc/NetworkManager/conf.d/wifi_backend.conf /etc/NetworkManager/conf.d/wifi_backend.conf.bak`
-   - `sudo mv /usr/lib/NetworkManager/conf.d/10-steamos-defaults.conf /usr/lib/NetworkManager/conf.d/10-steamos-defaults.conf.bak`
-
-   After renaming the config file, restart NetworkManager and make sure all instances of `iwd` are terminated so they don't conflict with Vanilla:
-   ```
-   sudo systemctl restart NetworkManager
-   sudo killall iwd
-   ```
-   Your internet connection will briefly reset, but once it restores you should be able to proceed to the next step.
-
-Note that there are minor issues that can occur when disabling `iwd` on the Steam Deck, hence why it is enabled by default. As such, you may want to toggle it back off when not using Vanilla. To do so, this process can be undone using the following commands:
-
-   - Depending on your version of SteamOS, the command to restore the old config will be ***one of*** the following (corresponding to whichever you used to rename it in the first place):
-      - `sudo mv /etc/NetworkManager/conf.d/wifi_backend.conf.bak /etc/NetworkManager/conf.d/wifi_backend.conf`
-      - `sudo mv /usr/lib/NetworkManager/conf.d/10-steamos-defaults.conf.bak /usr/lib/NetworkManager/conf.d/10-steamos-defaults.conf`
-
-   - Finally, restart NetworkManager. `iwd` should automatically be loaded.
-     ```
-     sudo systemctl restart NetworkManager   
-     ```
-
-Note that the SteamOS system is effectively reset to defaults upon update, so these files will be restored every update and you will need to repeat this process again for Vanilla to work correctly.
-
 ## Installation
 
 1. For installation, you will need to switch into **Desktop Mode**. This can be done by pressing the "STEAM" button, selecting the "Power" option, and selecting "Switch to Desktop".
@@ -52,8 +14,16 @@ Vanilla requires some low-level access to your system's wireless hardware to con
 
 As such, a Polkit rule is provided which will tell SteamOS to always allow running `vanilla-pipe` as root without needing to enter a password. Note that there are **inherent security risks** with allowing an executable to run as root without user intervention, and while vanilla-pipe doesn't do anything explicitly dangerous, we cannot make any security guarantees when doing this.
 
-**This section assumes you've set the `passwd` and disabled read-only as described in the "force WPA Supplicant backend" section.**
-
+1. Open a Terminal (Konsole).
+1. If you've never used `sudo` on the Steam Deck, you may need to set a password by entering the following command into the terminal:
+   ```
+   passwd
+   ```
+1. By default, the Steam Deck's system files are read-only. You will need to enable write access to do this by using the following command:
+   ```
+   sudo steamos-readonly disable
+   ```
+   Enter the password you set above when prompted.
 1. `cd` to the `bin` folder of the extracted Vanilla files like so:
    ```
    cd /home/deck/vanilla/bin
@@ -99,7 +69,7 @@ Vanilla will now be available in your Gaming Mode library under the "NON-STEAM" 
 
 ## Configuring the Home button
 
-The Wii U makes extensive use of its "Home" button, however there is no direct analog on the Steam Deck. When not using Steam (i.e. launching `bin/vanilla` directly), the STEAM button will be mapped to the Home button, however when using Steam, it is reserved for the Steam main menu.
+The Wii U makes extensive use of its "Home" button, however there is no direct analog on the Steam Deck. When not using Steam (i.e. launching `bin/vanilla` directly in Desktop Mode), the STEAM button will be mapped to the Home button, however when using Steam - which will be the case most of the time - it is reserved for the Steam main menu.
 
 As such, to use the Home button in Vanilla while using Steam/Gaming Mode, it is recommended to map its keyboard key to one of the additional Back Grip buttons.
 
@@ -113,25 +83,9 @@ As such, to use the Home button in Vanilla while using Steam/Gaming Mode, it is 
 | Key           | Function                               |
 | ------------- | -------------------------------------- |
 | Escape        | Disconnect from Wii U / Close Vanilla  |
+| H             | Home button                            |
 | F5            | Start/Stop Video Recording             |
 | F12           | Take Screenshot                        |
-
-## Gyroscope
-
-Vanilla can utilize the gyroscopes on the Steam Deck, however by default the Steam Deck assumes the game has no support for them and attempts to intercept and pass the data through to game as either joystick or mouse data. Since Vanilla supports the Steam Deck's gyroscopes natively, we need to make some modifications to ensure it has direct access to them.
-
-- In Desktop Mode, Vanilla is able to access the gyroscopes, but only if Steam is **COMPLETELY** closed (it will automatically run in the background by default). This can be done by tapping the Steam icon in the bottom right and selecting "Exit Steam" from the popup menu. Otherwise, Steam will reserve them and block Vanilla's access.
-- In Gaming Mode, Steam is always running, but you can disable Steam's interference by modifying Vanilla's launch options:
-  1. Enter Desktop Mode.
-  1. Open Steam.
-  1. Browse to the Vanilla entry you made in your Library.
-  1. Click the cogwheel button, or right click the entry in the list, and in the popup menu, click "Properties..."
-  1. Set "Launch Options" to the following:
-     ```
-     SDL_GAMECONTROLLER_ALLOW_STEAM_VIRTUAL_GAMEPAD="0" SDL_GAMECONTROLLER_IGNORE_DEVICES="" %command%
-     ```
-  1. Close the window.
-  You should now be able to re-enter Gaming Mode and run Vanilla with full accelerometer/gyroscope support.
 
 # Usage
 

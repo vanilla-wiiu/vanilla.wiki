@@ -8,49 +8,21 @@ The Steam Deck, as essentially a portable Linux PC with a tablet form factor, is
 1. Download Vanilla for x86_64 Linux from the [Releases](https://github.com/vanilla-wiiu/vanilla/releases/tag/continuous) section of this repository.
 1. Extract the files to a folder somewhere. It is recommended you extract them somewhere within your home folder (`/home/deck`) so you have full permissions to it and it doesn't get wiped from your system upon update. For the remainder of this guide, it will be assumed you extracted the files to a folder called `/home/deck/vanilla`.
 
-## Skip password prompt with Polkit (optional but highly recommended, and required for Gaming Mode)
+## Set account password
 
-Vanilla requires some low-level access to your system's wireless hardware to connect to the Wii U. This requires a small portion of it to run as root/superuser. Ordinarily, Vanilla will prompt the user for the root password when necessary, however this can be inconvenient, especially on a device without a keyboard like the Steam Deck. Additionally, in Gaming Mode, the Steam Deck is unable to show the password prompt at all, causing a `-1` error to occur in Vanilla when syncing/connecting.
+Vanilla requires some low-level access to your system's wireless hardware to connect to the Wii U. This requires a small portion of it to run as root/superuser.
 
-As such, a Polkit rule is provided which will tell SteamOS to always allow running `vanilla-pipe` as root without needing to enter a password. Note that there are **inherent security risks** with allowing an executable to run as root without user intervention, and while vanilla-pipe doesn't do anything explicitly dangerous, we cannot make any security guarantees when doing this.
+On the Steam Deck, to acquire root access, you must enter your account password, however the Steam Deck has no password set by default, disabling this functionality. If you have never set one before, you must set a password to use Vanilla:
 
 1. Open a Terminal (Konsole).
-1. If you've never used `sudo` on the Steam Deck, you may need to set a password by entering the following command into the terminal:
+1. Enter the following command into the terminal and press Enter:
    ```
    passwd
    ```
-1. By default, the Steam Deck's system files are read-only. You will need to enable write access to do this by using the following command:
-   ```
-   sudo steamos-readonly disable
-   ```
-   Enter the password you set above when prompted.
-1. `cd` to the `bin` folder of the extracted Vanilla files like so:
-   ```
-   cd /home/deck/vanilla/bin
-   ```
-   Change this if you extracted the files somewhere other than `/home/deck/vanilla`.
-1. Enable executing the Polkit installation script:
-   ```
-   sudo chmod +x vanilla-polkit-install.sh
-   ```
-1. Run the Polkit installation script:
-   ```
-   sudo ./vanilla-polkit-install.sh
-   ```
-   Follow the prompts. Crucially, you'll need to provide the absolute path to `vanilla-pipe`, which in this guide will be located at `/home/deck/vanilla/bin/vanilla-pipe`. This may be a different location if you extracted the files somewhere else.
 
-If there are no errors, Vanilla should now be able to run without needing to enter a password.
+Keep this password memorized because you will need to enter it when running Vanilla. For convenience, you can ask Vanilla to install a rule on the system that allows its backend to run as root without password entry, but you must enter the password at least once to do so.
 
-Note that the SteamOS system is effectively reset to defaults upon update, so every time you update, you'll need to disable read-only and run the script to reinstall the Polkit rule again. Additionally, if you ever move the extracted Vanilla files elsewhere, you'll need to run the script again because it uses an absolute path to `vanilla-pipe`.
-
-### Uninstall
-
-If for some reason you want to undo the Polkit rule installation, you can do so by deleting the following files:
-
-```
-/usr/share/polkit-1/actions/com.mattkc.vanilla.policy
-/usr/share/polkit-1/rules.d/com.mattkc.vanilla.rules
-```
+If you already have set a password with `passwd` before, you can skip this step.
 
 # Running
 

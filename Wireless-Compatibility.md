@@ -35,7 +35,7 @@ Due to these factors, the community maintains a list of hardware that is known t
 | Intel            | AC 9462          | ✅ Working | Used in Samsung Book (2021)
 | Intel            | AC 9560          | ✅ [Working](/vanilla-wiiu/vanilla/discussions/23) | Used in Lenovo 500e Chromebook 2nd Gen |
 | Intel            | AX 200           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/18) | Used in Thinkpad X13 Gen 1 |
-| Intel            | AX 201           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/44) | Used in gen 2 Thinkpad E14 (Intel) |
+| Intel            | AX 201           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/44) | Used in Gen 2 Thinkpad E14 (Intel) |
 | Intel            | AX 210           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/22) | Used in Samsung Book Pro (2021)
 | Intel            | AX 211           | ✅ Working           | Used in Surface Pro 9 (2023) |
 | Intel            | Advanced-N 6205  | ✅ [Working](/vanilla-wiiu/vanilla/discussions/23) | Used in Thinkpad T430 |
@@ -59,7 +59,7 @@ Due to these factors, the community maintains a list of hardware that is known t
 | Realtek          | RTL8821CU        | ✅ Working           |  |
 | Realtek          | RTL8822BE        | ✅ [Working](/vanilla-wiiu/vanilla/discussions/18) |  |
 | Realtek          | RTL8822C         | ✅ [Working](/vanilla-wiiu/vanilla/discussions/14) | Used in the Steam Deck |
-| Realtek          | RTL8822CE        | ✅ Working           | Used in HP Chromebook 14A |
+| Realtek          | RTL8822CE        | ✅ [Working](/vanilla-wiiu/discussions/84) | Used in HP Chromebook 14A and some Lenovo V-Series laptops |
 | Realtek          | RTL8852BE        | ✅ Working           | Used in Tuf Gaming B650 Plus Wifi and TP-Link Archer TX20E |
 | Realtek          | RTL8852AE        | ✅ Working           | |
 | Realtek          | RTW8821CU        | ✅ Working           | Used in TP-Link Archer T600UB Nano

@@ -51,7 +51,7 @@ Due to these factors, the community maintains a list of hardware that is known t
 | Qualcomm         | QCA9377          | ⚠️ [Partially Working](/vanilla-wiiu/vanilla/discussions/20) | Same as above, but disconnects after ~45 seconds |
 | Qualcomm         | QCNFA765         | ✅ Working           | |
 | Ralink           | RT5572           | ✅ Working           | Used in TP-Link TL-WDN3200 USB Wireless Adapter(s) |
-| Realtek          | RTL8723BU        | ❌ Not Working       | Used in the Gateway GWTC116-1X |
+| Realtek          | RTL8723BU        | ❌ Not Working       | Used in the Gateway GWTC116-1X Laptop |
 | Realtek          | RTL8811AU        | ✅ Working           | Requires [this driver](https://github.com/lwfinger/rtw88) |
 | Realtek          | RTL8812AU        | ✅ Working           | Requires [this driver](https://github.com/lwfinger/rtw88) |
 | Realtek          | RTL8821AU        | ✅ Working           | Requires [this driver](https://github.com/lwfinger/rtw88) |
@@ -60,6 +60,6 @@ Due to these factors, the community maintains a list of hardware that is known t
 | Realtek          | RTL8822BE        | ✅ [Working](/vanilla-wiiu/vanilla/discussions/18) |  |
 | Realtek          | RTL8822C         | ✅ [Working](/vanilla-wiiu/vanilla/discussions/14) | Used in the Steam Deck |
 | Realtek          | RTL8822CE        | ✅ [Working](/vanilla-wiiu/vanilla/discussions/84#discussioncomment-14604724) | Used in the HP Chromebook 14A and the Lenovo V14/V15 G4 ABP |
-| Realtek          | RTL8852BE        | ✅ Working           | Used in ASUS TUF Gaming B650 Plus Wifi Motherboard(s) and TP-Link Archer TX20E PCIe Wireless Card(s) |
+| Realtek          | RTL8852BE        | ✅ Working           | Used in the ASUS TUF Gaming B650 Plus Wifi Motherboard and TP-Link Archer TX20E PCIe Wireless Card(s) |
 | Realtek          | RTL8852AE        | ✅ Working           | |
 | Realtek          | RTW8821CU        | ✅ Working           | Used in TP-Link Archer T600UB Nano USB Wireless Adapter(s)

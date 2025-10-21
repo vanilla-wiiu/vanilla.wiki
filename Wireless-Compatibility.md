@@ -34,10 +34,11 @@ Due to these factors, the community maintains a list of hardware that is known t
 | Intel            | AC 9260          | ✅ Working           | Should work, in theory |
 | Intel            | AC 9462          | ✅ Working           | Used in the Samsung Book (2021) |
 | Intel            | AC 9560          | ✅ [Working](/vanilla-wiiu/vanilla/discussions/23) | Used in the Lenovo 500e Chromebook 2nd Gen |
-| Intel            | AX 200           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/18) | Used in the Thinkpad X13 Gen 1 |
-| Intel            | AX 201           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/44) | Used in the Thinkpad E14 Gen 2 (Intel) |
-| Intel            | AX 210           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/22) | Used in the Samsung Book Pro (2021) |
-| Intel            | AX 211           | ✅ Working           | Used in the Surface Pro 9 (2023) |
+| Intel            | AX101           | ✅ Working | Used in the Chuwi Gemibook Plus |
+| Intel            | AX200           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/18) | Used in the Thinkpad X13 Gen 1 |
+| Intel            | AX201           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/44) | Used in the Thinkpad E14 Gen 2 (Intel) |
+| Intel            | AX210           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/22) | Used in the Samsung Book Pro (2021) |
+| Intel            | AX211           | ✅ Working           | Used in the Surface Pro 9 (2023) |
 | Intel            | Advanced-N 6205  | ✅ [Working](/vanilla-wiiu/vanilla/discussions/23) | Used in the Thinkpad T430 |
 | Intel            | Advanced-N 6235  | ✅ Working           | Used in the Toshiba Satellite R945-P440 |
 | Intel            | WiFi Link 5100 AGN | ✅ Working           | |

@@ -60,7 +60,7 @@ Due to these factors, the community maintains a list of hardware that is known t
 | Realtek          | RTL8821CU        | ✅ Working           |  |
 | Realtek          | RTL8822BE        | ✅ [Working](/vanilla-wiiu/vanilla/discussions/18) |  |
 | Realtek          | RTL8822C         | ✅ [Working](/vanilla-wiiu/vanilla/discussions/14) | Used in the Steam Deck |
-| Realtek          | RTL8822CE        | ✅ [Working](/vanilla-wiiu/vanilla/discussions/84#discussioncomment-14604724) | Used in the HP Chromebook 14A and the Lenovo V14/V15 G4 ABP |
+| Realtek          | RTL8822CE        | ✅ [Working](/vanilla-wiiu/vanilla/discussions/84) | Used in the HP Chromebook 14A and the Lenovo V14/V15 G4 ABP |
 | Realtek          | RTL8852BE        | ✅ Working           | Used in the ASUS TUF Gaming B650 Plus Wifi Motherboard and TP-Link Archer TX20E PCIe Wireless Card(s) |
 | Realtek          | RTL8852AE        | ✅ Working           | |
 | Realtek          | RTW8821CU        | ✅ Working           | Used in TP-Link Archer T600UB Nano USB Wireless Adapter(s)

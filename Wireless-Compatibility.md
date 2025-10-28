@@ -44,7 +44,7 @@ Due to these factors, the community maintains a list of hardware that is known t
 | Intel            | WiFi Link 5100 AGN | ✅ Working           | |
 | MediaTek         | MT76x0           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/19) | Used in TP-Link Archer T2UH AC600 USB Wireless Adapter(s) and TP-Link Archer T3U Plus AC1300 USB Wireless Adapter(s) |
 | MediaTek         | MT7610U          | ✅ [Working](vanilla-wiiu/vanilla/discussions/75) | Used in ASUSTek Computer, Inc. USB-AC50 Wireless Adapter(s) |
-| MediaTek         | MT7921           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/17) | |
+| MediaTek         | MT7921           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/17) | Used in the ASUS ROG Zephyrus G14 GA401QM (2021) and the ASUS ROG Strix G15 (2021) |
 | MediaTek         | MT7922           | ❌ [Not Working](/vanilla-wiiu/vanilla/discussions/38) | Used in the ASUS ROG Ally (2023) - Also known as AMD RZ616 on some laptops |
 | Qualcomm         | Atheros AR9462   | ✅ [Working](/vanilla-wiiu/vanilla/discussions/30) | |
 | Qualcomm         | QCA206X          | ✅ Working           | Used in the Steam Deck OLED |

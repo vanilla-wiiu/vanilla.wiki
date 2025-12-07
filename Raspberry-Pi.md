@@ -51,6 +51,15 @@ Once `sdcard.img` has been generated, you can proceed with the "Flashing" instru
    make BR2_EXTERNAL="<VANILLA-SOURCE>/buildroot" vanilla_raspberrypi0w_defconfig
    ```
    Replace `<VANILLA-SOURCE>` to the absolute path that Vanilla's source code is located in.
+1. **OPTIONALLY:** You can make modifications to the system if you'd like using Buildroots config options:
+
+   ```
+   make menuconfig
+   ```
+   OR
+   ```
+   make xconfig
+   ```
 1. Finally, build the system:
    ```
    make

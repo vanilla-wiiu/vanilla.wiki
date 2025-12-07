@@ -4,6 +4,8 @@ The Raspberry Pi is the most well-known single-board computer. It is an attracti
 
 Vanilla currently officially supports the **Raspberry Pi Zero W**, however **it requires an external Wi-Fi adapter** connected via USB because the Pi's is only 2.4GHz and the Wii U requires 5GHz.
 
+The image currently comes with drivers/firmware for Ralink RT28XX wireless cards. For other cards that need additional wireless firmware/drivers, you may need to either build the image yourself or [make an issue](https://github.com/vanilla-wiiu/vanilla/issues/new) requesting it.
+
 # Flashing
 
 Images are available in the [Releases](https://github.com/vanilla-wiiu/vanilla/releases/latest) section.

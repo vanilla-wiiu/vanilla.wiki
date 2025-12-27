@@ -51,6 +51,7 @@ Due to these factors, the community maintains a list of hardware that is known t
 | Qualcomm         | QCA6174          | ⚠️ [Partially Working](/vanilla-wiiu/vanilla/discussions/17) | Used in the Surface Go (1st Gen); Working audio and input but no video, as below |
 | Qualcomm         | QCA9377          | ⚠️ [Partially Working](/vanilla-wiiu/vanilla/discussions/20) | Same as above, but disconnects after ~45 seconds |
 | Qualcomm         | QCNFA765         | ✅ Working           | |
+| Qualcomm         | WCN785x          | ✅ Working           | |
 | Ralink           | RT5572           | ✅ Working           | Used in TP-Link TL-WDN3200 USB Wireless Adapter(s) |
 | Realtek          | RTL8811AU        | ✅ Working           | Requires [this driver](https://github.com/lwfinger/rtw88) |
 | Realtek          | RTL8812AU        | ✅ Working           | Requires [this driver](https://github.com/lwfinger/rtw88) |

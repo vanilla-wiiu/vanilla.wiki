@@ -17,8 +17,8 @@ Due to these factors, the community maintains a list of hardware that is known t
 
 | Manufacturer     | Chipset          | Status               | Notes |
 | ---------------- |------------------|----------------------|-------|
-| Broadcom         | BCM4324          | ❌ [Not Working](/vanilla-wiiu/vanilla/discussions/23#discussioncomment-9777740) | |
 | Broadcom         | BCM43224         | ✅ Working           | Used in the MacBook Air (2011) |
+| Broadcom         | BCM4324          | ❌ [Not Working](/vanilla-wiiu/vanilla/discussions/23#discussioncomment-9777740) | |
 | Broadcom         | BCM43241         | ❌ Not Working       | Used in the Acer Aspire Switch 10 |
 | Broadcom         | BCM4331          | ❌ Not Working       | Used in the MacBook Pro (2011) |
 | Broadcom         | BCM4350          | ❌ [Not Working](/vanilla-wiiu/vanilla/discussions/17) | Used in Dell DW1820A M.2 Wireless Card(s) |
@@ -61,6 +61,6 @@ Due to these factors, the community maintains a list of hardware that is known t
 | Realtek          | RTL8822BE        | ✅ [Working](/vanilla-wiiu/vanilla/discussions/18) |  |
 | Realtek          | RTL8822C         | ✅ [Working](/vanilla-wiiu/vanilla/discussions/14) | Used in the Steam Deck |
 | Realtek          | RTL8822CE        | ✅ [Working](/vanilla-wiiu/vanilla/discussions/84) | Used in the HP Chromebook 14A and the Lenovo V14/V15 G4 ABP |
-| Realtek          | RTL8852BE        | ✅ Working           | Used in the ASUS TUF Gaming B650 Plus Wifi Motherboard and TP-Link Archer TX20E PCIe Wireless Card(s) |
 | Realtek          | RTL8852AE        | ✅ Working           | |
+| Realtek          | RTL8852BE        | ✅ Working           | Used in the ASUS TUF Gaming B650 Plus Wifi Motherboard and TP-Link Archer TX20E PCIe Wireless Card(s) |
 | Realtek          | RTW8821CU        | ✅ Working           | Used in TP-Link Archer T600UB Nano USB Wireless Adapter(s)

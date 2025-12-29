@@ -39,6 +39,10 @@ While it is possible to just open `bin/vanilla` to run Vanilla, you may wish to 
 
 Vanilla will now be available in your Gaming Mode library under the "NON-STEAM" section. You can return to Gaming Mode from Desktop Mode by clicking the "Return to Gaming Mode" button on the desktop.
 
+## Gyroscope
+
+The gyroscope will need to be enabled in Steam Input for Vanilla to have access to it. It doesn't matter which gyroscope setting you use (e.g. "as joystick", "as mouse", etc.) because Vanilla bypasses Steam Input's emulation and accesses the sensors directly, but it needs to not be set to "None" or else they will be turned off completely.
+
 ## Configuring the Home button
 
 The Wii U makes extensive use of its "Home" button, however there is no direct analog on the Steam Deck. When not using Steam (i.e. launching `bin/vanilla` directly in Desktop Mode), the STEAM button will be mapped to the Home button, however when using Steam - which will be the case most of the time - it is reserved for the Steam main menu.
@@ -52,12 +56,13 @@ As such, to use the Home button in Vanilla while using Steam/Gaming Mode, it is 
 1. Set whichever one you want to map to the "H Key", the default key mapped to the "Home" button in Vanilla.
 1. For the remaining buttons, it is recommended to either clear them so they can't be mistakenly pressed, or set them to something else. Here is a list of additional keys/functions you can set them to:
 
-| Key           | Function                               |
-| ------------- | -------------------------------------- |
-| Escape        | Disconnect from Wii U / Close Vanilla  |
-| H             | Home button                            |
-| F5            | Start/Stop Video Recording             |
-| F12           | Take Screenshot                        |
+| Key           | Function                                                   |
+| ------------- | ---------------------------------------------------------- |
+| Escape        | Disconnect from Wii U / Close Vanilla                      |
+| H             | Home button                                                |
+| Y             | TV button (otherwise maps to "..." which is also reserved) |
+| F5            | Start/Stop Video Recording                                 |
+| F12           | Take Screenshot                                            |
 
 # Usage
 

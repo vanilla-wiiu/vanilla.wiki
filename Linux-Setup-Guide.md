@@ -4,13 +4,22 @@ For the most part, any modern Linux PC should be able to run Vanilla out of the 
 
 The following are notes on specific platforms/situations that should be taken into account:
 
-# Windowed Mode
+# Full Screen/Windowed Mode
 
-By default, Vanilla starts in full screen for the best experience on touch-based devices with limited input. If you're on a desktop computer or a developer, you may prefer running in windowed mode. This can be done by running with the `-w` parameter. For example:
+The full screen state can be toggled in the Settings. However, on some setups (e.g. embedded systems), it may be preferable to start Vanilla in full screen or windowed mode without having to change anything in the config. The following command-line arguments can be used to override the setting in the config:
 
+```
+-w      Force Vanilla to launch in windowed mode
+-f      Force Vanilla to launch in full screen mode
+```
+
+For example, to force Vanilla to launch in windowed mode, you can run:
 ```
 ./vanilla -w
 ```
+
+> [!NOTE]
+> When running in full screen, the cursor is hidden to best accommodate devices with touch screens. The UI can still be navigated using button controls.
 
 # Skipping the sudo/root/administrator prompt when syncing or connecting to a console
 

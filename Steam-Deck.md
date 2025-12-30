@@ -41,7 +41,7 @@ Vanilla will now be available in your Gaming Mode library under the "NON-STEAM" 
 
 ## Gyroscope
 
-The gyroscope will need to be enabled in Steam Input for Vanilla to have access to it. It doesn't matter which gyroscope setting you use (e.g. "as joystick", "as mouse", etc.) because Vanilla bypasses Steam Input's emulation and accesses the sensors directly, but it needs to not be set to "None" or else they will be turned off completely.
+The gyroscope will need to be enabled in Steam Input for Vanilla to have access to it (under "Gyro Behavior" in Steam's per-game input settings). It doesn't matter which gyroscope setting you use (e.g. "as joystick", "as mouse", etc.) because Vanilla bypasses Steam Input's emulation and accesses the sensors directly, but it needs to not be set to "None" or else they will be turned off completely.
 
 ## Configuring the Home button
 

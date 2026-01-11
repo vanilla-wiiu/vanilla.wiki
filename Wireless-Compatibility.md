@@ -24,6 +24,7 @@ Due to these factors, the community maintains a list of hardware that is known t
 | Broadcom         | BCM4350          | ❌ [Not Working](/vanilla-wiiu/vanilla/discussions/17) | Used in Dell DW1820A M.2 Wireless Card(s) |
 | Broadcom         | BCM4356          | ✅ Working | Used in the Nintendo Switch, but it requires [these patches](https://github.com/vanilla-wiiu/nexmon) |
 | Broadcom         | BCM4360          | ❌ Not Working       | Used in the MacBook Air (Early 2015) |
+| Broadcom         | BCM43602         | ❌ Not Working       | Used in the MacBook Pro (Early 2015) |
 | Broadcom         | BCM4378          | ❌ Not Working       | Used in all Macs with the M1 chipset |
 | Infineon         | CYW43455         | ❌ Not Working       | Used in the Raspberry Pi 5 |
 | Intel            | AC 3165          | ✅ Working           | |

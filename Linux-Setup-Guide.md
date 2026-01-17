@@ -32,6 +32,16 @@ To solve this, Vanilla can **optionally** install a Polkit rule that allows `van
 
 In order to install the Polkit action, enter Vanilla's "Settings" screen, and press "Enable Root Password Skip".
 
+# Switch Pro Controller gyroscope
+
+While the Nintendo Switch Pro Controller should work fine out of the box, you may need to add a udev rule to `/etc/udev/rules.d/70-gyro.rules` to get the gyroscope working properly.
+
+```
+SUBSYSTEM=="input", ENV{ID_INPUT_ACCELEROMETER}=="?*", TAG+="uaccess"
+```
+
+After adding the rule, the gyroscope should function.
+
 # Raspberry Pi
 
 While Vanilla is technically capable of running on Raspberry Pis, Pis frequently use embedded Broadcom wireless hardware which is [FullMAC](wireless-compatibility), and therefore unable to connect to a Wii U. If you attach a secondary USB wireless adapter that _is_ compatible, Vanilla should run fine.

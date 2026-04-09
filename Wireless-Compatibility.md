@@ -65,3 +65,4 @@ Due to these factors, the community maintains a list of hardware that is known t
 | Realtek          | RTL8852AE        | ✅ Working           | |
 | Realtek          | RTL8852BE        | ✅ Working           | Used in the ASUS TUF Gaming B650 Plus Wifi Motherboard and TP-Link Archer TX20E PCIe Wireless Card(s) |
 | Realtek          | RTW8821CU        | ✅ Working           | Used in TP-Link Archer T600UB Nano USB Wireless Adapter(s)
+| AICSemi          | AIC8800          | ✅ Working           | Found in many cheap USB Wi-Fi adapters on AliExpress.

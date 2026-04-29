@@ -22,7 +22,7 @@ Vanilla should load and from then onwards you should be able to use it as normal
 
 # Manually set up a Linux distribution for the Nintendo Switch (Advanced)
 
-Vanilla's "homebrew app" for the Nintendo Switch is technically not an "app" per se, it's a self-contained extremely lightweight Linux distribution with all necessary drivers/patches/etc. pre-installed to allow Vanilla to connect to the Wii U as a gamepad. If for whatever reason you would prefer not to use it, it is possible to set up most standard Linux distributions to run Vanilla too, however the process is complicated.
+Vanilla's "homebrew app" for the Nintendo Switch is technically not an "app" per se, it's a self-contained extremely lightweight live Linux distribution with all necessary drivers/patches/etc. pre-installed to allow Vanilla to connect to the Wii U as a gamepad. If, for whatever reason, you would prefer not to use it, it is possible to set up most standard Linux distributions to run Vanilla too, however the process is complicated and not recommended for beginners.
 
 ## Broadcom Patches
 

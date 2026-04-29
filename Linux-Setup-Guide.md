@@ -47,12 +47,20 @@ After adding the rule, the gyroscope should function.
 
 # Raspberry Pi
 
-While Vanilla is technically capable of running on Raspberry Pis, Pis frequently use embedded Broadcom wireless hardware which is [FullMAC](wireless-compatibility), and therefore unable to connect to a Wii U. If you attach a secondary USB wireless adapter that _is_ compatible, Vanilla should run fine.
+The Raspberry Pi Zero and Zero 2 are officially supported targets for Vanilla. As tiny, cheap, yet highly capable computer boards, they are a natural fit as the "brain" of a gamepad clone made from scratch. Vanilla provides prebuilt images (made with Buildroot) in the [Releases](https://github.com/vanilla-wiiu/vanilla/releases/) section that should get you started on building something like this.
+
+However there are some caveats you should be made aware of:
+
+- The onboard Wi-Fi chipsets of the Zero W and Zero 2W cannot be used with Vanilla since they are 2.4GHz-only (the gamepad connection requires 5GHz). A compatible 5GHz USB Wi-Fi adapter must be used instead.
+- The Pi's hardware decoder does not appear to be capable of zero latency decoding. There always appears to be roughly four frames of latency, enough to be just barely noticeable during gameplay. Depending on the kinds of games you play, this may or may not be a dealbreaker, but certainly isn't ideal.
+  - While this isn't an issue with software decoding, the Pi Zero and Zero 2W's CPUs are not quite fast enough to decode the Wii U's video feed in realtime.
+
+Other than those concerns, the Pi Zero is a fine hardware platform for a dedicated Vanilla device.
 
 # Nintendo Switch
 
-Similarly to the Raspberry Pi, the Nintendo Switch uses an embedded FullMAC Broadcom wireless adapter which is incapable of connecting to a Wii U on its own in the stock firmware. However, since the Switch is a significant target device, there are now firmware patches for its wireless adapter (BCM4356) you can install to run Vanilla without a secondary USB wireless adapter. The patches and their installation instructions are located [here](https://github.com/vanilla-wiiu/nexmon). The installation process can be complex, so a compatible secondary USB wireless adapter can still be used to facilitate a connection.
+The Nintendo Switch is an officially supported target for Vanilla. It [has its own dedicated page](https://github.com/vanilla-wiiu/vanilla/wiki/Nintendo-Switch) on this wiki for further details about setting it up.
 
 # Steam Deck
 
-The Steam Deck has [its own dedicated page](https://github.com/vanilla-wiiu/vanilla/wiki/Steam-Deck) on this wiki for further details about setting it up.
+The Steam Deck is an officially supported target for Vanilla. It has [its own dedicated page](https://github.com/vanilla-wiiu/vanilla/wiki/Steam-Deck) on this wiki for further details about setting it up.

@@ -22,6 +22,9 @@ Vanilla should load and from then onwards you should be able to use it as normal
 > [!NOTE]
 > The Vanilla app for Hekate requires no installation or partitioning, just click it in the "More Configs" menu and it will run. Any permanent data (e.g. configuration files, screenshots, video recordings) will be stored on your SD card at `/switchroot/vanilla/data`.
 
+> [!NOTE]
+> If booting fails with `Failed to launch Kernel!`, the method you used to copy the files resulted in incorrect file permissions/attributes (e.g. using ftpd + FileZilla). To make this less likely to occur, copy the archive using any method and extract it _on the device_ instead (e.g. using [Sphaira](https://github.com/ITotalJustice/sphaira) FileBrowser).
+
 ## Manually set up a Linux distribution for the Nintendo Switch (Advanced)
 
 Vanilla's "homebrew app" for the Nintendo Switch is technically not an "app" per se, it's a self-contained extremely lightweight live Linux distribution with all necessary drivers/patches/etc. pre-installed to allow Vanilla to connect to the Wii U as a gamepad. If, for whatever reason, you would prefer not to use it, it is possible to set up most standard Linux distributions to run Vanilla too, however the process is complicated and not recommended for beginners.

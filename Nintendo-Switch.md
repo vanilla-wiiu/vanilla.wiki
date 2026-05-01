@@ -51,4 +51,4 @@ For the most part, Vanilla will run as normal on the Switch, however there are a
 - Detached joycons and HDMI output is not implemented, not because it isn't possible, but because they would take considerable effort to get working reliably and there isn't really a good reason to use the Switch as a Wii U gamepad in either of these hardware configurations.
 - Volume buttons are functional, however there is (currently) no on-screen display for them.
 - The Power button can be pressed to close Vanilla and return to Hekate. It may take a few seconds to respond. If nothing has happened after 10 seconds, Vanilla may have frozen and you may have to hard power off by holding the Power button for 10 seconds.
-- The gyroscope functionality works on the nintendo switch release build (not on the manual linux distro set up). However, it is very jittery.
+- The gyroscope functionality works on the Nintendo Switch release build (not on the manual linux distro set up). However, it is very jittery.

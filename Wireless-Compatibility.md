@@ -32,7 +32,7 @@ Due to these factors, the community maintains a list of hardware that is known t
 | Intel            | AC 7265          | ✅ Working           | |
 | Intel            | AC 8260          | ✅ [Working](/vanilla-wiiu/vanilla/discussions/17) | Used in the Thinkpad T470 (depending on configuration) |
 | Intel            | AC 8265          | ✅ [Working](/vanilla-wiiu/vanilla/discussions/42) | Used in the Thinkpad T470 (depending on configuration), the Thinkpad T480, the Thinkpad X280, and the Latitude 7490 (depending on configuration) |
-| Intel            | AC 9260          | ✅ Working           | Should work, at least in theory |
+| Intel            | AC 9260          | ✅ Working           | |
 | Intel            | AC 9462          | ✅ Working           | Used in the Samsung Book (2021) |
 | Intel            | AC 9560          | ✅ [Working](/vanilla-wiiu/vanilla/discussions/23) | Used in the Lenovo 500e Chromebook 2nd Gen |
 | Intel            | AX101           | ✅ Working | Used in the Chuwi Gemibook Plus |

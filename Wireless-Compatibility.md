@@ -39,7 +39,7 @@ Due to these factors, the community maintains a list of hardware that is known t
 | Intel            | AX200           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/18) | Used in the Thinkpad X13 Gen 1 |
 | Intel            | AX201           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/44) | Used in the Thinkpad E14 Gen 2 (Intel) |
 | Intel            | AX210           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/22) | Used in the Samsung Book Pro (2021) |
-| Intel            | AX211           | ✅ Working           | Used in the Surface Pro 9 (2023), Latitude 5440 |
+| Intel            | AX211           | ✅ Working           | Used in the Surface Pro 9 (2023) and Latitude 5440 |
 | Intel            | Advanced-N 6205  | ✅ [Working](/vanilla-wiiu/vanilla/discussions/23) | Used in the Thinkpad T430 |
 | Intel            | Advanced-N 6235  | ✅ Working           | Used in the Toshiba Satellite R945-P440 |
 | Intel            | WiFi Link 5100 AGN | ✅ Working           | |

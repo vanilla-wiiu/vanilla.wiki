@@ -39,7 +39,7 @@ Due to these factors, the community maintains a list of hardware that is known t
 | Intel            | AX200           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/18) | Used in the Thinkpad X13 Gen 1 |
 | Intel            | AX201           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/44) | Used in the Thinkpad E14 Gen 2 (Intel) |
 | Intel            | AX210           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/22) | Used in the Samsung Book Pro (2021) |
-| Intel            | AX211           | ✅ Working           | Used in the Surface Pro 9 (2023) |
+| Intel            | AX211           | ✅ Working           | Used in the Surface Pro 9 (2023), Latitude 5440 |
 | Intel            | Advanced-N 6205  | ✅ [Working](/vanilla-wiiu/vanilla/discussions/23) | Used in the Thinkpad T430 |
 | Intel            | Advanced-N 6235  | ✅ Working           | Used in the Toshiba Satellite R945-P440 |
 | Intel            | WiFi Link 5100 AGN | ✅ Working           | |
@@ -64,6 +64,6 @@ Due to these factors, the community maintains a list of hardware that is known t
 | Realtek          | RTL8822C         | ✅ [Working](/vanilla-wiiu/vanilla/discussions/14) | Used in the Steam Deck |
 | Realtek          | RTL8822CE        | ✅ [Working](/vanilla-wiiu/vanilla/discussions/84) | Used in the HP Chromebook 14A and the Lenovo V14/V15 G4 ABP |
 | Realtek          | RTL8852AE        | ✅ Working           | |
-| Realtek          | RTL8852BE        | ✅ Working           | Used in the ASUS TUF Gaming B650 Plus Wifi Motherboard and TP-Link Archer TX20E PCIe Wireless Card(s) |
+| Realtek          | RTL8852BE        | ✅ Working           | Used in the ASUS TUF Gaming B650 Plus Wifi Motherboard, TP-Link Archer TX20E PCIe Wireless Card(s) and Latitude 5440|
 | Realtek          | RTW8821CU        | ✅ Working           | Used in TP-Link Archer T600UB Nano USB Wireless Adapter(s)
 | AICSemi          | AIC8800          | ✅ Working           | Found in many cheap USB Wi-Fi adapters on AliExpress.

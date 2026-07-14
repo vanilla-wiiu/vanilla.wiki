@@ -8,7 +8,7 @@ If your firewall does NOT allow blanket rules (or your setup is non-local), you 
 
 # Opening ports
 
-For Vanilla to work, you must ensure the following **UDP** ports are open:
+For Vanilla to work, you must ensure the following **UDP** ports are open (if you have `vanilla-pipe` running on a different system, the same ports must be open on that system too):
 
 - Incoming
   - 50110
@@ -23,7 +23,7 @@ For Vanilla to work, you must ensure the following **UDP** ports are open:
   - 50022
   - 50023
 
-For a **non-local** setup (i.e. where `vanilla-pipe` is on a different computer), you will also need to open the following **UDP** ports on **BOTH** systems so they can communicate with each other:
-
-- 51000 (incoming on the "pipe" system, outgoing on the "frontend" system)
-- 51100 (incoming on the "frontend" system, outgoing on the "pipe" system)
+If `vanilla-pipe` is on a separate system, you must also open these **UDP** ports on both systems:
+- Incoming & Outgoing
+  - 51000
+  - 51100

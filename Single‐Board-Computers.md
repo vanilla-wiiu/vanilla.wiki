@@ -1,4 +1,10 @@
-The Raspberry Pi is the most well-known single-board computer. It is an attractive core for a Wii U gamepad clone since it is small, cheap, but powerful and extensible enough to handle all major gamepad functionality.
+Single-board computers (e.g. Raspberry Pi) make for very attractive cores for a potential Wii U gamepad clone, being small and cheap with low power consumption, while also capable and extensible enough to handle all major gamepad functionality.
+
+There are many single-board computers available, each with pros and cons, many of which can affect 
+
+# Hardware Considerations
+
+While most Wii U gamepad can be trivially replicated by almost all SBCs, there 
 
 # Hardware
 

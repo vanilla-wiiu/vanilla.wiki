@@ -18,19 +18,21 @@ There is a wide range of single-board computers out there and many constantly be
 
 The Raspberry Pi is by far the most popular and widely supported family of single-board computers, and in theory, even the cheapest models, Raspberry Pi Zero (2015) and the Raspberry Pi Zero 2 (2022), has enough power to handle the workload of a Wii U gamepad. Unfortunately, the Raspberry Pi Zero/Zero 2's hardware decoder introduces roughly 4 frames of latency into the video feed, making it workable but ultimately suboptimal for gaming. Their Wi-Fi chip is also limited to 2.4GHz, requiring an external USB 5GHz Wi-Fi adapter to connect to the Wii U.
 
-### Orange Pi Zero 2W / 3 (Mostly Recommended)
+Later/faster Raspberry Pis may mitigate these issues - at the very least, several higher end models do provide 5GHz Wi-Fi support (however they are FullMAC with no available patch as of this writing). It is unknown whether any models have a zero-latency video decoder, however the latest models are likely powerful enough to decode on the CPU in the worst case scenario (however this arguably makes them overkill for what is otherwise a simple use case).
 
-The Orange Pi is a lesser-known but quite capable single-board computer family. The Orange Pi Zero 2W in particular is very clearly modeled on the Raspberry Pi Zero/Zero 2 design, however it is considerably more powerful, and both the Orange Pi Zero 2W / 3 even feature 5GHz Wi-Fi on the board. However, the 5GHz Wi-Fi is unfortunately unusable for Vanilla. While it is possible to patch the firmware to accept a connection to the Wii U, the Wi-Fi chip has a hard maximum frame size of 1500 bytes, while the Wii U frequently sends larger packets ~1700-1800 bytes. So much like the Raspberry Pi, it still requires an external USB Wi-Fi adapter to connect to the Wii U, however the Orange Pi's hardware video decoder introduces zero latency, making it a preferable option.
+### Orange Pi Zero 2W / Zero 3 (Recommended)
 
-# Hardware
+The Orange Pi is a lesser-known but quite capable single-board computer family. The Orange Pi Zero 2W in particular is very clearly modeled on the Raspberry Pi Zero/Zero 2 design, however it is considerably more powerful, and (unlike the Raspberry Pi Zero) has a zero-latency hardware decoder that makes it preferable for gaming.
 
-Vanilla currently officially supports the **Raspberry Pi Zero W**, however **it requires an external Wi-Fi adapter** connected via USB because the Pi's is only 2.4GHz and the Wii U requires 5GHz.
+The Orange Pi Zero 2W and Zero 3 also feature 5GHz Wi-Fi on the board, however it is unfortunately unusable for Vanilla. They are FullMAC cards, meaning they require a firmware patch to connect to the Wii U, and even then they have a hard maximum receiving frame size limit of 1,500 bytes, while the Wii U sends frames that are up to 1,800 bytes in size. This appears to be a hardware limitation (i.e. not patchable in firmware), so ultimately an external USB Wi-Fi adapter is required for these boards too.
 
-The image currently comes with drivers/firmware for Ralink RT28XX wireless cards. For other cards that need additional wireless firmware/drivers, you may need to either build the image yourself or [make an issue](https://github.com/vanilla-wiiu/vanilla/issues/new) requesting it.
+# Software
 
-# Flashing
+Vanilla provides Buildroot support for the Orange Pi Zero 2W/Zero 3 and the Raspberry Pi Zero/Zero 2. Prebuilt images are available for testing, however in reality you will almost certainly need to customize the image for whatever hardware you choose for your design (for example, the prebuilt image contains driver support only for the Ralink RT28xx family of Wi-Fi cards, you'll need to add the correct drivers for your card).
 
-Images are available in the [Releases](https://github.com/vanilla-wiiu/vanilla/releases/latest) section.
+### Flashing
+
+Use these instructions to write an `sdcard.img` generated from Buildroot (either a prebuilt image supplied in the [Releases](https://github.com/vanilla-wiiu/vanilla/releases/latest) section or a build you've made yourself to your SD card.
 
 To flash to your Pi's SD card, use `dd`:
 
@@ -40,29 +42,13 @@ sudo dd if=sdcard.img bs=1M of=/dev/sdX
 
 **CAUTION:** `dd` used improperly can lead to **SEVERE** data loss. Use with caution.
 
-Replace `/dev/sdX` with the correct identifier for your SD card. You can determine this using `lsblk`.
+Replace `/dev/sdX` with the correct identifier for your SD card. You can determine this using `lsblk`. It may also take the form of `/dev/mmcblkX`.
 
 **NOTE:** The image provides a system partition of roughly 100MB, which is enough for Vanilla, however if you intend to record a lot of videos or screenshots, you may want to expand this partition to fill the rest of your SD card with a tool like GParted.
 
-# Compiling
+### Compiling
 
-Vanilla uses the Buildroot system.
-
-## Docker (recommended)
-
-If you have Docker set up, you can build with the following commands:
-
-```
-cd docker/raspberrypi0w
-docker build . -t vanilla-raspberrypi0w:latest
-docker run -v <VANILLA-SOURCE>:/vanilla -v <OUTPUT-DIR>:/install vanilla-raspberrypi0w:latest
-```
-
-Replace `<VANILLA-SOURCE>` to the absolute path that Vanilla's source code is located in. Replace `<OUTPUT-DIR>` with a directory you want `sdcard.img` to be output to.
-
-Once `sdcard.img` has been generated, you can proceed with the "Flashing" instructions above.
-
-## Manual
+Vanilla's Raspberry Pi/Orange Pi images use the Buildroot system:
 
 1. Clone the Buildroot repository and switch to version `2025.11-rc2`:
    ```
@@ -72,17 +58,18 @@ Once `sdcard.img` has been generated, you can proceed with the "Flashing" instru
    ```
 1. Initialize Buildroot with Vanilla's defconfig:
    ```
-   make BR2_EXTERNAL="<VANILLA-SOURCE>/buildroot" vanilla_raspberrypi0w_defconfig
+   make BR2_EXTERNAL="<VANILLA-SOURCE>/buildroot" <defconfig>
    ```
    Replace `<VANILLA-SOURCE>` to the absolute path that Vanilla's source code is located in.
-1. **OPTIONALLY:** You can make modifications to the system if you'd like using Buildroots config options:
+   Replace `<defconfig>` with a corresponding defconfig in `/buildroot/configs`
+1. To make make modifications to the system (which you will probably need to do at some point), you can use the following Buildroot config options:
 
    ```
-   make menuconfig
+   make menuconfig  # For CLI menus
    ```
    OR
    ```
-   make xconfig
+   make xconfig  # For GUI (Qt) menus
    ```
 1. Finally, build the system:
    ```

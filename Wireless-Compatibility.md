@@ -68,4 +68,4 @@ Due to these factors, the community maintains a list of hardware that is known t
 | Realtek          | RTL8852CU        | ✅ Working           | Used in the TP-Link Archer TXE70UH AXE5400 USB Wireless Adapter (V1) |
 | Realtek          | RTW8821CU        | ✅ Working           | Used in TP-Link Archer T600UB Nano USB Wireless Adapter(s)
 | AICSemi          | AIC8800          | ✅ Working           | Found in many cheap USB Wi-Fi adapters on AliExpress.
-| Realtek          | RTL8723DE        | ✅ Working (needs more testing) |  Might require [this driver](https://github.com/lwfinger/rtw88), but is most likely working, though [results are currently unconfirmed]
+| Realtek          | RTL8723DE        | ❌ Not Working (needs more testing) |  Might require [this driver](https://github.com/lwfinger/rtw88), but doesn't have 5 GHz connection.

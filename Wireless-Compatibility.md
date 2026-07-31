@@ -65,5 +65,6 @@ Due to these factors, the community maintains a list of hardware that is known t
 | Realtek          | RTL8822CE        | ✅ [Working](/vanilla-wiiu/vanilla/discussions/84) | Used in the HP Chromebook 14A and the Lenovo V14/V15 G4 ABP |
 | Realtek          | RTL8852AE        | ✅ Working           | |
 | Realtek          | RTL8852BE        | ✅ Working           | Used in the ASUS TUF Gaming B650 Plus Wifi Motherboard, TP-Link Archer TX20E PCIe Wireless Card(s) and Latitude 5440|
+| Realtek          | RTL8852CU        | ✅ Working           | Used in the TP-Link Archer TXE70UH AXE5400 USB Wireless Adapter (V1) |
 | Realtek          | RTW8821CU        | ✅ Working           | Used in TP-Link Archer T600UB Nano USB Wireless Adapter(s)
 | AICSemi          | AIC8800          | ✅ Working           | Found in many cheap USB Wi-Fi adapters on AliExpress.

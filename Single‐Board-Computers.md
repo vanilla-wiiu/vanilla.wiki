@@ -5,7 +5,7 @@ Single-board computers (e.g. Raspberry Pi) make for very attractive cores for a 
 While most Wii U gamepad can be trivially replicated by almost all SBCs, there are some major concerns that affect which one you should choose:
 
 - **Display output:** A gamepad obviously needs some kind of display, and while many are equipped with some form of HDMI, some utilize an alternate interface such as MIPI DSI, and some have no video output at all. You will want to ensure whatever screen 
-- **Hardware video decoding:** Generally these low-powered systems are not powerful enough to decode the gamepad's video feed purely in software, and will need at minimum to be capable of decoding 480p60 (854x480). Thankfully most single-board computers with any video capability can at least decode 1080p30, which is more than enough for our purposes. However, many low-power hardware video decoders used single-board computers may introduce a certain amount of latency, making them unsuitable for gaming, that is frequently undocumented. Check the "Hardware Recommendations" section for more information.
+- **Hardware video decoding:** Generally these low-powered systems are not powerful enough to decode the gamepad's video feed purely in software, and will need at minimum to be capable of decoding 480p60 (854x480). Thankfully most single-board computers with any video capability can at least decode 1080p30, which is more than enough for our purposes. However, some low-power hardware video decoders used in single-board computers may introduce a certain amount of undocumented latency. It is recommended to test your hardware thoroughly before committing to it.
 - **5GHz Wi-Fi (semi-optional):** 5GHz Wi-Fi is a hard requirement for communicating to the Wii U as a gamepad, and is unfortunately rare on single-board computers (most of which stick to 2.4GHz). However, as long as your SBC has USB 2.0 (or faster) support, you should be able to connect any compatible off-the-shelf Wi-Fi adapter and use that instead.
 
 In general, you should research and plan out what parts you intend to use in advance to ensure they're all compatible before you invest in any particular part.
@@ -14,15 +14,13 @@ In general, you should research and plan out what parts you intend to use in adv
 
 There is a wide range of single-board computers out there and many constantly being developed and released. This page may not be up-to-date with the latest hardware offerings, so it is recommended to research others 
 
-### Raspberry Pi Zero / Zero 2 (Not Recommended)
+### Raspberry Pi Zero / Zero 2
 
-The Raspberry Pi is by far the most popular and widely supported family of single-board computers, and in theory, even the cheapest models, Raspberry Pi Zero (2015) and the Raspberry Pi Zero 2 (2022), has enough power to handle the workload of a Wii U gamepad. Unfortunately, the Raspberry Pi Zero/Zero 2's hardware decoder introduces roughly 4 frames of latency into the video feed, making it workable but ultimately suboptimal for gaming. Their Wi-Fi chip is also limited to 2.4GHz, requiring an external USB 5GHz Wi-Fi adapter to connect to the Wii U.
+The Raspberry Pi is by far the most popular and widely supported family of single-board computers, and in theory, even the cheapest models, Raspberry Pi Zero (2015) and the Raspberry Pi Zero 2 (2022), has enough power to handle the workload of a Wii U gamepad. Unfortunately their Wi-Fi chip is also limited to 2.4GHz, requiring an external USB 5GHz Wi-Fi adapter to connect to the Wii U.
 
-Later/faster Raspberry Pis may mitigate these issues - at the very least, several higher end models do provide 5GHz Wi-Fi support (however they are FullMAC with no available patch as of this writing). It is unknown whether any models have a zero-latency video decoder, however the latest models are likely powerful enough to decode on the CPU in the worst case scenario (however this arguably makes them overkill for what is otherwise a simple use case).
+### Orange Pi Zero 2W / Zero 3
 
-### Orange Pi Zero 2W / Zero 3 (Recommended)
-
-The Orange Pi is a lesser-known but quite capable single-board computer family. The Orange Pi Zero 2W in particular is very clearly modeled on the Raspberry Pi Zero/Zero 2 design, however it is considerably more powerful, and (unlike the Raspberry Pi Zero) has a zero-latency hardware decoder that makes it preferable for gaming.
+The Orange Pi is a lesser-known but quite capable single-board computer family. The Orange Pi Zero 2W in particular is very clearly modeled on the Raspberry Pi Zero/Zero 2 design, however it has a considerably more powerful CPU and hardware video decoder, which may reduce latency and lag compared to the Raspberry Pi Zero.
 
 The Orange Pi Zero 2W and Zero 3 also feature 5GHz Wi-Fi on the board, however it is unfortunately unusable for Vanilla. They are FullMAC cards, meaning they require a firmware patch to connect to the Wii U, and even then they have a hard maximum receiving frame size limit of 1,500 bytes, while the Wii U sends frames that are up to 1,800 bytes in size. This appears to be a hardware limitation (i.e. not patchable in firmware), so ultimately an external USB Wi-Fi adapter is required for these boards too.
 

@@ -45,17 +45,9 @@ SUBSYSTEM=="input", ENV{ID_INPUT_ACCELEROMETER}=="?*", TAG+="uaccess"
 
 After adding the rule, the gyroscope should function.
 
-# Raspberry Pi
+# Raspberry Pi / Orange Pi / other single-board computers
 
-The Raspberry Pi Zero and Zero 2 are officially supported targets for Vanilla. As tiny, cheap, yet highly capable computer boards, they are a natural fit as the "brain" of a gamepad clone made from scratch. Vanilla provides prebuilt images (made with Buildroot) in the [Releases](https://github.com/vanilla-wiiu/vanilla/releases/) section that should get you started on building something like this.
-
-However there are some caveats you should be made aware of:
-
-- The onboard Wi-Fi chipsets of the Zero W and Zero 2W cannot be used with Vanilla since they are 2.4GHz-only (the gamepad connection requires 5GHz). A compatible 5GHz USB Wi-Fi adapter must be used instead.
-- The Pi's hardware decoder does not appear to be capable of zero latency decoding. There always appears to be roughly four frames of latency, enough to be just barely noticeable during gameplay. Depending on the kinds of games you play, this may or may not be a dealbreaker, but certainly isn't ideal.
-  - While this isn't an issue with software decoding, the Pi Zero and Zero 2W's CPUs are not quite fast enough to decode the Wii U's video feed in realtime.
-
-Other than those concerns, the Pi Zero is a fine hardware platform for a dedicated Vanilla device.
+A single-board computer is a natural fit for building a gamepad around, being small, low-powered, yet capable. They [have their own dedicated page](https://github.com/vanilla-wiiu/vanilla/wiki/Single‐Board-Computers) on this wiki for further details about setting them up.
 
 # Nintendo Switch
 

@@ -26,7 +26,7 @@ Due to these factors, the community maintains a list of hardware that is known t
 | Broadcom         | BCM4360          | ❌ Not Working       | Used in the MacBook Air (Early 2015) |
 | Broadcom         | BCM43602         | ❌ Not Working       | Used in the MacBook Pro (Early 2015) |
 | Broadcom         | BCM4378          | ❌ Not Working       | Used in all Macs with the M1 chipset |
-| Broadcom         | BCM4389          | ⚠️ [Partially Working](https://github.com/vanilla-wiiu/vanilla/discussions/457)| Used in the Google Tensor G2 (Seen in the Pixel 7 and 7a). Constantly disconnects and cannot stay connected for more than a few seconds if lucky |
+| Broadcom         | BCM4389          | ✅ [Working](https://github.com/vanilla-wiiu/vanilla/discussions/457)| Used in the Google Tensor G2 (Seen in the Pixel 7 and 7a). More testing is required to determine if audio works. |
 | Infineon         | CYW43455         | ❌ Not Working       | Used in the Raspberry Pi 5 |
 | Intel            | AC 3165          | ✅ Working           | |
 | Intel            | AC 3168          | ✅ Working           | |

@@ -71,3 +71,4 @@ Due to these factors, the community maintains a list of hardware that is known t
 | AICSemi          | AIC8800          | ✅ Working           | Found in many cheap USB Wi-Fi adapters on AliExpress.
 | Realtek          | RTL8723DE        | ❌ Not Working (needs more testing) |  Might require [this driver](https://github.com/lwfinger/rtw88), but doesn't have 5 GHz connection.
 | Realtek          | RTL8812BU        | ✅ [Working](/vanilla-wiiu/vanilla/discussions/151) | Used in the TP-Link Archer T3U Plus AC1300 USB Adapter and some versions of the TP-Link Archer T4U Plus. Requires [this driver](https://github.com/lwfinger/rtw88) |
+| Realtek          | RTL8922AE        | ✅ [Working](/vanilla-wiiu/vanilla/discussions/458) | Used in the GIGABYTE B850 EAGLE WIFI7 ICE motherboard

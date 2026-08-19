@@ -45,6 +45,7 @@ Due to these factors, the community maintains a list of hardware that is known t
 | Intel            | Advanced-N 6205  | ✅ [Working](/vanilla-wiiu/vanilla/discussions/23) | Used in the Thinkpad T430 |
 | Intel            | Advanced-N 6235  | ✅ Working           | Used in the Toshiba Satellite R945-P440 |
 | Intel            | WiFi Link 5100 AGN | ✅ Working           | |
+| Intel            | PRO/Wireless 5100 AGN | ❌ [Not Working](/vanilla-wiiu/vanilla/discussions/38) | Used in the HP Pavilion DV7 1060ec |
 | MediaTek         | MT76x0           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/19) | Used in TP-Link Archer T2UH AC600 USB Wireless Adapter(s) and TP-Link Archer T3U Plus AC1300 USB Wireless Adapter(s) |
 | MediaTek         | MT7610U          | ✅ [Working](vanilla-wiiu/vanilla/discussions/75) | Used in ASUSTek Computer, Inc. USB-AC50 Wireless Adapter(s) |
 | MediaTek         | MT7921           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/17) | Used in the ASUS ROG Zephyrus G14 (2021), the ASUS ROG Strix G15 (2021), and the ASUS TUF Gaming F15 (2021) |

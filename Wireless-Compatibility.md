@@ -17,7 +17,7 @@ Due to these factors, the community maintains a list of hardware that is known t
 
 | Manufacturer     | Chipset          | Status               | Notes |
 | ---------------- |------------------|----------------------|-------|
-| AzureWave        | AW-NB037H        |❌ [Not Working](/vanilla-wiiu/vanilla/discussions/469|Used in the Asus K53SV laptop|
+| AzureWave        | AW-NB037H        |❌ [Not Working](/vanilla-wiiu/vanilla/discussions/469)|Used in the Asus K53SV laptop|
 | Broadcom         | BCM43224         | ✅ Working           | Used in the MacBook Air (2011) |
 | Broadcom         | BCM4324          | ❌ [Not Working](/vanilla-wiiu/vanilla/discussions/23#discussioncomment-9777740) | |
 | Broadcom         | BCM43241         | ❌ Not Working       | Used in the Acer Aspire Switch 10 |

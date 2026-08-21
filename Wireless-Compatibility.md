@@ -52,6 +52,7 @@ Due to these factors, the community maintains a list of hardware that is known t
 | MediaTek         | MT7922           | ❌ [Not Working](/vanilla-wiiu/vanilla/discussions/38) | Used in the ASUS ROG Ally (2023); Also known as AMD RZ616 on some laptops |
 | Qualcomm         | Atheros AR9285   | ❌ [Not Working](/vanilla-wiiu/vanilla/discussions/469) | Used in the Acer Aspire One D260 |
 | Qualcomm         | Atheros AR9462   | ✅ [Working](/vanilla-wiiu/vanilla/discussions/30) | |
+| Qualcomm         | Atheros AR9485   | ❌ [Not Working](/vanilla-wiiu/vanilla/discussions/470) | Used in the Sony Vaio SVE111B11W |
 | Qualcomm         | QCA206X          | ✅ Working           | Used in the Steam Deck OLED |
 | Qualcomm         | QCA6174          | ⚠️ [Partially Working](/vanilla-wiiu/vanilla/discussions/17) | Used in the Surface Go (1st Gen); Working audio and input but no video, as below |
 | Qualcomm         | QCA9377          | ⚠️ [Partially Working](/vanilla-wiiu/vanilla/discussions/20) | Same as above, but disconnects after ~45 seconds |

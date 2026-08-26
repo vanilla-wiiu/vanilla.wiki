@@ -30,4 +30,4 @@ If your Android phone supports USB OTG, a dedicated device has been developed th
 
 ## Frontend-only
 
-As a last resort, it is possible to use a middleman device (usually a [Linux](Linux-Setup-Guide) computer) running [`vanilla-pipe`](Pipe) to make the connection to the Wii U and forward packets to the Android phone. This works, however depending on the quality of your home network, can introduce lag and latency. However, it's the only approach that requires no root access and no USB OTG. Use only if necessary.
+As a last resort, it is possible to use a middleman device (usually a Linux computer/Raspberry Pi) running [`vanilla-pipe`](Pipe) to make the connection to the Wii U and forward packets to the Android phone. This works, however depending on the quality of your home network, can introduce lag and latency. However, it's the only approach that requires no root access and no USB OTG. Use only if necessary.

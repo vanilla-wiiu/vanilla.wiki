@@ -19,10 +19,10 @@ Once rooted, the main concern is whether your device's Wi-Fi hardware is compati
 
 The following devices are known to either work out of the box or have firmware patches available:
 
-| Device                                  | Release Year  | Notes                                                                                             |
-| ------------------------------------    | ------------- | - |
-| [Nexus 6](Android-%E2%80%90-Nexus-6)    | 2014          | Firmware patch available ([see dedicated page](Android-%E2%80%90-Nexus-6)) | 
-| [HTC One M9](Android-%E2%80%90-Nexus-6) | 2015          | Untested, but shares the same Wi-Fi chipset as the Nexus 6, so the same instructions should work. |
+| Device                                  | Identifier    | Year | Notes                                                                                             |
+| ------------------------------------    | ------------- | ---- | - |
+| [Nexus 6](Android-%E2%80%90-Nexus-6)    | shamu         | 2014 | Firmware patch available ([see dedicated page](Android-%E2%80%90-Nexus-6)) | 
+| [HTC One M9](Android-%E2%80%90-Nexus-6) | hima          | 2015 | Untested, but shares the same Wi-Fi chipset as the Nexus 6, so the same instructions should work. |
 
 ## USB Wi-Fi adapter (coming soon)
 

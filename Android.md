@@ -13,12 +13,16 @@ Several approaches have been developed to get the best Vanilla experience possib
 
 If your Android device is "rooted" and your Wi-Fi hardware is compatible, you don't need to do anything special. You can just download the Vanilla APK from the Releases section and "Local" mode will work out of the box.
 
-### Supported Hardware
+### Compatible Devices
 
-Once rooted, the main concern is whether your device's Wi-Fi hardware is compatible. If you can verify it is a SoftMAC chipset, it should work out of the box with no issues. However, if it is a FullMAC device, you may require a firmware patch.
+Once rooted, the main concern is whether your device's Wi-Fi hardware is compatible. Since Wi-Fi hardware is rarely replaceable in Android devices (outside of the USB Wi-Fi adapter option - see below), this effectively equates to whether whole devices are compatible. If you can verify your device uses a SoftMAC chipset, it should work out of the box with no issues. However, if it uses a FullMAC chipset, it may require significantly more effort.
 
-- [Nexus 6](Android-%E2%80%90-Nexus-6)
-- HTC One M9 (untested, but shares the same Wi-Fi chipset as the [Nexus 6](Android-%E2%80%90-Nexus-6) so the same instructions should work)
+The following devices are known to either work out of the box or have firmware patches available:
+
+| Device                                  | Release Year  | Notes                                                                                             |
+| ------------------------------------    | ------------- | - |
+| [Nexus 6](Android-%E2%80%90-Nexus-6)    | 2014          | Firmware patch available ([see dedicated page](Android-%E2%80%90-Nexus-6)) | 
+| [HTC One M9](Android-%E2%80%90-Nexus-6) | 2015          | Untested, but shares the same Wi-Fi chipset as the Nexus 6, so the same instructions should work. |
 
 ## USB Wi-Fi adapter (coming soon)
 

@@ -17,7 +17,7 @@ If your Android device is "rooted" and your Wi-Fi hardware is compatible, you do
 
 Once rooted, the main concern is whether your device's Wi-Fi hardware is compatible. If you can verify it is a SoftMAC chipset, it should work out of the box with no issues. However, if it is a FullMAC device, you may require a firmware patch.
 
-- [Nexus 6](Android---Nexus-6)
+- [Nexus 6](Android-%E2%80%90-Nexus-6)
 - HTC One M9 (untested, but shares the same Wi-Fi chipset as the [Nexus 6](Android-%E2%80%90-Nexus-6) so the same instructions should work)
 
 ## USB Wi-Fi adapter (coming soon)

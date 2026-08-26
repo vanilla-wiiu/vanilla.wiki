@@ -1,0 +1,33 @@
+Vanilla officially supports Android phones and tablets, however the restrictive nature of mobile software and hardware means many considerations must be made for it to work.
+
+# Challenges
+
+- **Rooting:** Vanilla requires low-level root access to Wi-Fi hardware to achieve a connection to the Wii U. The vast majority of Android devices are configured to disallow root access from any userspace program, and several have no means to enable it. Additionally, even if you can "root" your device, you may not want to, as rooting reduces security.
+- **[Wi-Fi Hardware Compatibility](Wireless-Compatibility):** Many phone chipsets are FullMAC, meaning they handle all Wi-Fi security protocols internally. This has the benefit of reducing energy consumption, however it inadvertently blocks Vanilla's ability to connect to the Wii U (if the chipset is controlling the security protocols, that means Vanilla can't).
+
+# Approaches
+
+Several approaches have been developed to get the best Vanilla experience possible depending on your setup, ranked from best-to-worst:
+
+## Fully self-contained/standalone (if you have root access and compatible Wi-Fi hardware)
+
+If your Android device is "rooted" and your Wi-Fi hardware is compatible, you don't need to do anything special. You can just download the Vanilla APK from the Releases section and "Local" mode will work out of the box.
+
+### Supported Hardware
+
+Once rooted, the main concern is whether your device's Wi-Fi hardware is compatible. If you can verify it is a SoftMAC chipset, it should work out of the box with no issues. However, if it is a FullMAC device, you may require a firmware patch.
+
+- [Nexus 6](Android---Nexus-6)
+- HTC One M9 (untested, but shares the same Wi-Fi chipset as the [Nexus 6](Android---Nexus-6) so the same instructions should work)
+
+## USB Wi-Fi adapter (coming soon)
+
+If your Android phone supports USB OTG (i.e. a USB connected to your phone's USB-C or micro-USB port), Vanilla can talk to an external USB Wi-Fi adapter without requiring root access. The Wi-Fi adapter must be [compatible](Wireless-Compatibility), but there should be no other restrictions.
+
+## Dedicated Pipe (coming soon)
+
+If your Android phone supports USB OTG, a dedicated device has been developed that can achieve connection with the Wii U based on the RTL8720DN.
+
+## Frontend-only
+
+As a last resort, it is possible to use a middleman device (usually a [Linux](Linux-Setup-Guide) computer) running [`vanilla-pipe`](Pipe) to make the connection to the Wii U and forward packets to the Android phone. This works, however depending on the quality of your home network, can introduce lag and latency. However, it's the only approach that requires no root access and no USB OTG. Use only if necessary.

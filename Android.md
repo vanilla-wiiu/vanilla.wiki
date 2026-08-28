@@ -24,7 +24,7 @@ The following devices are known to either work out of the box or have firmware p
 | [Nexus 6](Android-%E2%80%90-Nexus-6)     | shamu         | 2014 | Firmware patch available ([see dedicated page](Android-%E2%80%90-Nexus-6)) | 
 | [HTC One M9](Android-%E2%80%90-Nexus-6)  | hima          | 2015 | Untested, but shares the same Wi-Fi chipset as the Nexus 6, so the same instructions should work. |
 | [Google Pixel 7](https://github.com/vanilla-wiiu/vanilla/discussions/476 )| panther       | 2022 | No firmware patch needed surprisingly enough. Video seems to flicker, but otherwise works flawlessly. |
-| Google Pixel 7 Pro                       | cheetah       | 2022 | Untested, but shares the same Wi-FI chipset as the Pixel 7 |
+| Google Pixel 7 Pro                       | cheetah       | 2022 | Untested, but shares the same Wi-Fi chipset as the Pixel 7 |
 
 ## USB Wi-Fi adapter (coming soon)
 

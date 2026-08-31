@@ -38,11 +38,13 @@ To flash to your Pi's SD card, use `dd`:
 sudo dd if=sdcard.img bs=1M of=/dev/sdX
 ```
 
-**CAUTION:** `dd` used improperly can lead to **SEVERE** data loss. Use with caution.
+> [!WARNING] 
+> `dd` used improperly can lead to **SEVERE** data loss. Use with caution.
 
 Replace `/dev/sdX` with the correct identifier for your SD card. You can determine this using `lsblk`. It may also take the form of `/dev/mmcblkX`.
 
-**NOTE:** The image provides a system partition of roughly 100MB, which is enough for Vanilla, however if you intend to record a lot of videos or screenshots, you may want to expand this partition to fill the rest of your SD card with a tool like GParted.
+> [!NOTE]
+> The image provides a system partition of roughly 100MB, which is enough for Vanilla, however if you intend to record a lot of videos or screenshots, you may want to expand this partition to fill the rest of your SD card with a tool like GParted.
 
 ### Compiling
 

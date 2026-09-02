@@ -49,6 +49,7 @@ Due to these factors, the community maintains a list of hardware that is known t
 | Intel            | PRO/Wireless 5100 AGN | ❌ [Not Working](/vanilla-wiiu/vanilla/discussions/38) | Used in the HP Pavilion DV7 1060ec |
 | Intel            | WiFi Link 5100 AGN | ✅ Working           | |
 | MediaTek         | MT6761           | ❌ Not Working         | The MT6761 is an ARM SoC with built-in WiFi, the built in Wi-Fi does not have a model number. Used in a lot of cheap Android devices. |
+| MediaTek         | MT7668           |  ❌ Not Working        | Used in Amazon Fire Stick 4K first gen
 | MediaTek         | MT76x0           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/19) | Used in TP-Link Archer T2UH AC600 USB Wireless Adapter(s) and TP-Link Archer T3U Plus AC1300 USB Wireless Adapter(s) |
 | MediaTek         | MT7610U          | ✅ [Working](vanilla-wiiu/vanilla/discussions/75) | Used in ASUSTek Computer, Inc. USB-AC50 Wireless Adapter(s) |
 | MediaTek         | MT7921           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/17) | Used in the ASUS ROG Zephyrus G14 (2021), the ASUS ROG Strix G15 (2021), and the ASUS TUF Gaming F15 (2021) |

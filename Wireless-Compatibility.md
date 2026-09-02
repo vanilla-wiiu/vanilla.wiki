@@ -17,7 +17,6 @@ Due to these factors, the community maintains a list of hardware that is known t
 
 | Manufacturer     | Chipset          | Status               | Notes |
 | ---------------- |------------------|----------------------|-------|
-| AzureWave        | AW-NB037H        | ❌ [Not Working](/vanilla-wiiu/vanilla/discussions/469) | Used in the Asus K53SV |
 | Broadcom         | BCM43224         | ✅ Working           | Used in the MacBook Air (2011) |
 | Broadcom         | BCM4324          | ❌ [Not Working](/vanilla-wiiu/vanilla/discussions/23#discussioncomment-9777740) | |
 | Broadcom         | BCM43241         | ❌ Not Working       | Used in the Acer Aspire Switch 10 |
@@ -54,9 +53,7 @@ Due to these factors, the community maintains a list of hardware that is known t
 | MediaTek         | MT7610U          | ✅ [Working](vanilla-wiiu/vanilla/discussions/75) | Used in ASUSTek Computer, Inc. USB-AC50 Wireless Adapter(s) |
 | MediaTek         | MT7921           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/17) | Used in the ASUS ROG Zephyrus G14 (2021), the ASUS ROG Strix G15 (2021), and the ASUS TUF Gaming F15 (2021) |
 | MediaTek         | MT7922           | ❌ [Not Working](/vanilla-wiiu/vanilla/discussions/38) | Used in the ASUS ROG Ally (2023); Also known as AMD RZ616 on some laptops |
-| Qualcomm         | Atheros AR9285   | ❌ [Not Working](/vanilla-wiiu/vanilla/discussions/469) | Used in the Acer Aspire One D260 |
 | Qualcomm         | Atheros AR9462   | ✅ [Working](/vanilla-wiiu/vanilla/discussions/30) | |
-| Qualcomm         | Atheros AR9485   | ❌ [Not Working](/vanilla-wiiu/vanilla/discussions/470) | Used in the Sony Vaio SVE111B11W |
 | Qualcomm         | QCA206X          | ✅ Working           | Used in the Steam Deck OLED |
 | Qualcomm         | QCA6174          | ⚠️ [Partially Working](/vanilla-wiiu/vanilla/discussions/17) | Used in the Surface Go (1st Gen); Working audio and input but no video, as below |
 | Qualcomm         | QCA9377          | ⚠️ [Partially Working](/vanilla-wiiu/vanilla/discussions/20) | Same as above, but disconnects after ~45 seconds |
@@ -79,6 +76,5 @@ Due to these factors, the community maintains a list of hardware that is known t
 | Realtek          | RTL8852CU        | ✅ Working           | Used in the TP-Link Archer TXE70UH AXE5400 USB Wireless Adapter (V1) |
 | Realtek          | RTW8821CU        | ✅ Working           | Used in TP-Link Archer T600UB Nano USB Wireless Adapter(s)
 | AICSemi          | AIC8800          | ✅ Working           | Found in many cheap USB Wi-Fi adapters on AliExpress.
-| Realtek          | RTL8723DE        | ❌ Not Working (needs more testing) |  Might require [this driver](https://github.com/lwfinger/rtw88), but doesn't have 5 GHz connection.
 | Realtek          | RTL8812BU        | ✅ [Working](/vanilla-wiiu/vanilla/discussions/151) | Used in the TP-Link Archer T3U Plus AC1300 USB Adapter and some versions of the TP-Link Archer T4U Plus. Requires [this driver](https://github.com/lwfinger/rtw88) |
 | Realtek          | RTL8922AE        | ✅ [Working](/vanilla-wiiu/vanilla/discussions/458) | Used in the GIGABYTE B850 EAGLE WIFI7 ICE motherboard

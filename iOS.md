@@ -12,7 +12,7 @@ If you wish to self-compile instead of use an existing build, you can generate a
 git clone https://github.com/vanilla-wiiu/vanilla.git
 cd vanilla
 mkdir build && cd build
-cmake .. -G Xcode --toolchain ../cmake/ios-toolchain.cmake
+cmake .. -G Xcode --toolchain ../cmake/ios-toolchain.cmake -DCMAKE_POLICY_VERSION_MINIMUM=3.5
 ```
 
 This project can then be built/signed/deployed with Xcode, or alternatively you can use CMake itself to generate an iOS build with:

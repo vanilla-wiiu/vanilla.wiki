@@ -61,6 +61,7 @@ Due to these factors, the community maintains a list of hardware that is known t
 | Qualcomm         | WCN3660A         | ❌ Not Working       | Used in Samsung Galaxy Tab 4 10.1 |
 | Qualcomm         | WCN3680          | ❌ Not Working       | Used in LG Stylo 3 Plus |
 | Qualcomm         | WCN3990          | ❌ Not Working       |Used in the Google Pixel 3a XL and the original OnePlus Nord. Hangs on "DHCP ESTABLISHED"|
+| Qualcomm         | WCN6856-102      | ❌ Not Working       |Used on the Quest 3 and Quest 3s|
 | Qualcomm         | WCN785x          | ✅ Working           | |
 | Ralink           | RT5572           | ✅ Working           | Used in TP-Link TL-WDN3200 USB Wireless Adapter(s) |
 | Realtek          | RTL8811AU        | ✅ Working           | Requires [this driver](https://github.com/lwfinger/rtw88) |

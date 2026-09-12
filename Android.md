@@ -28,6 +28,8 @@ The following devices are known to either work out of the box or have firmware p
 | Google Pixel 6a                          | bluejay       | 2022 | Connection works OOTB, Some graphical issues with HW encode (LineageOS 22); Stock Android 17 also works flawlessly, no issues detected with HW encode |
 | [Google Pixel 7](https://github.com/vanilla-wiiu/vanilla/discussions/476 )| panther       | 2022 | No firmware patch needed surprisingly enough. |
 | Google Pixel 7 Pro                       | cheetah       | 2022 | Untested, but shares the same Wi-Fi chipset as the Pixel 7 |
+| Meta Quest 3                             | eureka        | 2023 | Seems to pair with a Wii U, but when trying to connect, it hangs on "Connecting to Wii U" forever |
+| Meta Quest 3S                            | panther       | 2023 | Untested, but shares the same Wi-Fi chipset as the Quest 3 |
 
 
 ## USB Wi-Fi adapter (coming soon)

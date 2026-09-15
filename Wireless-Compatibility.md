@@ -46,6 +46,7 @@ Due to these factors, the community maintains a list of hardware that is known t
 | Intel            | BE201           | ✅ Working           | Used in ThinkPad X1 2-in-1 Gen 10 |
 | Intel            | Advanced-N 6205  | ✅ [Working](/vanilla-wiiu/vanilla/discussions/23) | Used in the Thinkpad T430 |
 | Intel            | Advanced-N 6235  | ✅ Working           | Used in the Toshiba Satellite R945-P440 |
+| Intel            | Cannon Point-LP CNVi | ✅ [Working](https://github.com/vanilla-wiiu/vanilla/issues/494)           | Used in the Dell Latitude 7200 2-in-1 Tablet |
 | Intel            | PRO/Wireless 5100 AGN | ❌ [Not Working](/vanilla-wiiu/vanilla/discussions/38) | Used in the HP Pavilion DV7 1060ec |
 | Intel            | WiFi Link 5100 AGN | ✅ Working           | |
 | MediaTek         | MT6761           | ❌ Not Working         | The MT6761 is an ARM SoC with built-in WiFi, the built in Wi-Fi does not have a model number. Used in a lot of cheap Android devices. |

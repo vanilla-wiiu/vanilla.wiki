@@ -24,9 +24,15 @@ Keep this password memorized because you will need to enter it when running Vani
 
 If you already have set a password with `passwd` before, you can skip this step.
 
-# Running
+# Running from Desktop Mode
 
-While it is possible to just open `bin/vanilla` to run Vanilla, you may wish to add it to Steam for easier access. This section covers this process, as well as some downsides you may encounter if you do so.
+You can just open `bin/vanilla` to run Vanilla in Desktop Mode. After successfully connecting to a Wii U, activate the Gamepad action set: by default, this is done by holding the menu button (≡). This will stop Vanilla from disconnecting every time you press B, which is bound to Escape in the Desktop action set.
+
+If you've customized your button layout for Desktop Mode, just make sure your layout is appropriate for Vanilla.
+
+# Running from Steam / Gaming Mode
+
+While it is possible to run Vanilla in Desktop Mode as described above, you may wish to add it to Steam for easier access. This section covers this process, as well as some downsides you may encounter if you do so.
 
 ## Adding Vanilla to Steam
 

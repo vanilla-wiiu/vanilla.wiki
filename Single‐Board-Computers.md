@@ -4,7 +4,7 @@ Single-board computers (e.g. Raspberry Pi) make for very attractive cores for a 
 
 While most Wii U gamepad can be trivially replicated by almost all SBCs, there are some major concerns that affect which one you should choose:
 
-- **Display output:** A gamepad obviously needs some kind of display, and while many are equipped with some form of HDMI, some utilize an alternate interface such as MIPI DSI, and some have no video output at all. You will want to ensure whatever screen 
+- **Display output:** A gamepad obviously needs some kind of display, and while many are equipped with some form of HDMI, some utilize an alternate interface such as MIPI DSI, and some have no video output at all. You will want to ensure whatever screen you intend to use can connect to your SBC.
 - **Hardware video decoding:** Generally these low-powered systems are not powerful enough to decode the gamepad's video feed purely in software, and will need at minimum to be capable of decoding 480p60 (854x480). Thankfully most single-board computers with any video capability can at least decode 1080p30, which is more than enough for our purposes. However, some low-power hardware video decoders used in single-board computers may introduce a certain amount of undocumented latency. It is recommended to test your hardware thoroughly before committing to it.
 - **5GHz Wi-Fi (semi-optional):** 5GHz Wi-Fi is a hard requirement for communicating to the Wii U as a gamepad, and is unfortunately rare on single-board computers (most of which stick to 2.4GHz). However, as long as your SBC has USB 2.0 (or faster) support, you should be able to connect any compatible off-the-shelf Wi-Fi adapter and use that instead.
 

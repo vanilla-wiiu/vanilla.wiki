@@ -127,11 +127,13 @@ then,
 ```
 usbipd list
 ```
-then run
+It will show you a list of sharable USB devices. Note the busid of your Wi-Fi card, it usually looks like x-x.
+
+Run
 ```
 usbipd bind -b <busid>
 ```
-where busid is the busid of your Wi-Fi card. It usually looks something like 2-3.
+to bind your Wi-Fi card to USB/IP and have it be ready to be attached to WSL2.
 
 > [!NOTE]
 > There are two ways of attaching USB devices to WSL
@@ -139,7 +141,7 @@ where busid is the busid of your Wi-Fi card. It usually looks something like 2-3
 
 1. Letting Windows handle it:
 
-In a administrator Powershell terminal, run
+In a administrator Powershell window, run
 ```
 usbipd attach --wsl -b <busid>
 ```

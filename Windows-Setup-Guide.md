@@ -15,3 +15,7 @@ Further instructions for setting up a Linux virtual machine can be found on the 
 ### Can I use WSL?
 
 No. WSL does not get direct access to Wi-Fi hardware, so it cannot be used for Vanilla.
+
+### Can I use WSL2?
+
+Yes, WSL2 can be used, but it requires some setup. By default, the kernel that comes with WSL2 does not include many of the kernel modules and kernel APIs needed to enable wireless support and support the WPA2 PTK generation. This means we will need to compile our own kernel to enable these missing features. More information to set up WSL2 for use with Vanilla can be found [here](Windows-%E2%80%90-WSL2)

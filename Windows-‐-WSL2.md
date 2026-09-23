@@ -110,27 +110,30 @@ sudo make install
 ```
 
 ## Installing the kernel
+
+> [!WARNING]
+> This part uses `legoisle` as the username. Adjust to your actual username.
+> Do not blindly copy and paste.
+
 Copy vmlinux from your build directory to your Windows user folder.
-
 For example,
-`cp vmlinux /mnt/c/Users/legoisle/`
-where `legoisle` is your username
-
+```
+cp vmlinux /mnt/c/Users/legoisle/
+```
 Next, edit your `.wslconfig` or create it.
-Again, for example run,
-`nano /mnt/c/Users/legoisle/.wslconfig`
+```
+nano /mnt/c/Users/legoisle/.wslconfig
+```
 and add
 ```
 [wsl2]
 kernel=C:\\Users\\legoisle\\vmlinux
 ```
-where `legoisle` is your username.
-
 In a Powershell window, run
 ```
 wsl --shutdown
 ```
-to completely shut down WSL and let it load your freshly compiled kernel on its next boot.
+to completely shut down WSL to let it load your freshly compiled kernel on its next boot.
 
 ## Attaching your USB Wi-Fi adapter.
 

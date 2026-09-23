@@ -76,7 +76,22 @@ Now we need to add the drivers to the kernel.
 
 Under `Device Drivers --> Network device support --> Wireless LAN` you will need the driver for your wifi card. Enable the relevant modules for your hardware with `y` or `m`. Nearly all wireless hardware has a in-tree kernel driver, meaning that it will be here somewhere.
 
-TODO: Add relevant info and instructions about firmware loader to bake required firmware images into the kernel
+> [!NOTE]
+> Linux kernels older than 6.12 may not include all of the `rtw88` drivers, or not have any `rtw88` drivers at all.
+> If this is the case for you, you will need to grab [the backport from lwfinger](https://github.com/lwfinger/rtw88) and install that.
+> It is recommended to run its `sudo make install_fw` first so its firmware files are in the expected location for the firmware guide below.
+
+You will also likely need to build the kernel with the firmware included in the final image (see note above). To do this, first you need to head to `Device Drivers --> Generic Driver Options --> Firmware loader` and make sure `Firmware loading facility (FW_LOADER)` is enabled with `y`. Next, to actually include the firmware in the kernel, under `Build named firmware blobs into the kernel binary (EXTRA_FIRMWARE)`, you will need to provide the path of the firmware binary. It is relative to the firmware directory, for example, if your firmware binary is 
+```
+/lib/firmware/rtw88/rtw8822b_fw.bin
+```
+you would provide 
+```
+rtw88/rtw8822b_fw.bin
+```
+
+
+Under `Firmware blobs root directory (EXTRA_FIRMWARE_DIR)` you will provide the root directory of the firmware. By default, this is `/lib/firmware` and you shouldn't need to change this, unless your firmware is not in one of the `linux-firmware-x` packages and you manually grabbed it.
 
 ## Compiling the kernel
 

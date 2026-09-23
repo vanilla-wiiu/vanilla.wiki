@@ -46,10 +46,10 @@ make menuconfig -j$(nproc)
 ## Configuring the kernel
 In menuconfig, there are a couple things we need to enable for Vanilla.
 
->[!NOTE]
+>[!TIP]
 >You can press `/` to search in menuconfig
 
->[!NOTE]
+>[!IMPORTANT]
 > WSL2 can have difficulty dynamically loading firmware.
 > If you have issues with loading firmware, you can bake them into the kernel image
 
@@ -76,12 +76,12 @@ Now we need to add the drivers to the kernel.
 
 Under `Device Drivers --> Network device support --> Wireless LAN` you will need the driver for your wifi card. Enable the relevant modules for your hardware with `y` or `m`. Nearly all wireless hardware has a in-tree kernel driver, meaning that it will be here somewhere.
 
-> [!NOTE]
+> [!IMPORTANT]
 > Linux kernels older than 6.12 may not include all of the `rtw88` drivers, or not have any `rtw88` drivers at all.
 > If this is the case for you, you will need to grab [the backport from lwfinger](https://github.com/lwfinger/rtw88) and install that.
 > It is recommended to run its `sudo make install_fw` first so its firmware files are in the expected location for the firmware guide below.
 
-You will also likely need to build the kernel with the firmware included in the final image (see note above). To do this, first you need to head to `Device Drivers --> Generic Driver Options --> Firmware loader` and make sure `Firmware loading facility (FW_LOADER)` is enabled with `y`. Next, to actually include the firmware in the kernel, under `Build named firmware blobs into the kernel binary (EXTRA_FIRMWARE)`, you will need to provide the path of the firmware binary. It is relative to the firmware directory, for example, if your firmware binary is 
+You will also likely need to build the kernel with the firmware included in the final image (see warning about WSL2 loading firmware above). To do this, first you need to head to `Device Drivers --> Generic Driver Options --> Firmware loader` and make sure `Firmware loading facility (FW_LOADER)` is enabled with `y`. Next, to actually include the firmware in the kernel, under `Build named firmware blobs into the kernel binary (EXTRA_FIRMWARE)`, you will need to provide the path of the firmware binary. It is relative to the firmware directory, for example, if your firmware binary is 
 ```
 /lib/firmware/rtw88/rtw8822b_fw.bin
 ```
@@ -171,7 +171,7 @@ sudo usbip list -r $(ip route show | grep default | awk '{print $3}')
 It will show you a list of exportable devices along with the busid.
 To attach your Wi-Fi adapter, run
 
-> [!NOTE]
+> [!IMPORTANT]
 > If you configured `vhci-hcd` as a module, you will need to run `sudo modprobe vhci-hcd` first
 
 ```

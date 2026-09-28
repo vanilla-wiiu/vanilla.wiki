@@ -20,16 +20,19 @@ sudo apt install bash-completion build-essential gcc g++ avr-libc avrdude defaul
 sudo update-alternatives --install /usr/local/sbin/usbip usbip $(ls /usr/lib/linux-tools/*/usbip | tail -n1) 20
 ```
 * Install your Wi-Fi card's firmware
-For example, if you have a Realtek card, run:
+> [!WARNING]
+> The following commands to install and extract firmware are just an example.
+> You will need to figure out what hardware you have and thus which firmware you require on your own.<br>
+> ***Do not blindly copy and paste.***
+
 ```
 sudo apt install linux-firmware-realtek
 ```
 Since the firmware comes in a .zst compressed bundle, we need to decompress it to include it in the kernel (see note below). Luckily, the decompression process is relatively simple.
-For example, if you have a RTL8812BU chipset card, run
 ```
 sudo zstd -d -k /lib/firmware/rtw88/rtw8822b_fw.bin.zst
 ```
-(Adjust to your actual hardware and firmware requirements)
+
 * Download and prepare the kernel:
 ```
 wget https://github.com/microsoft/WSL2-Linux-Kernel/archive/refs/tags/linux-msft-wsl-$(uname -r | cut -d- -f 1).tar.gz
@@ -96,8 +99,8 @@ Under `Firmware blobs root directory (EXTRA_FIRMWARE_DIR)` you will provide the 
 ## Compiling the kernel
 
 > [!NOTE]
-> Compilation of the Linux kernel can take anywhere from 30 minutes to several hours.
-> This may take a long time.
+> Compilation of the Linux kernel can take anywhere from 30 minutes to several hours, depending on your hardware.
+> This may take a *long* time.
 
 ```
 make -j$(nproc)
@@ -112,8 +115,8 @@ sudo make install
 ## Installing the kernel
 
 > [!WARNING]
-> This part uses `legoisle` as the username. Adjust to your actual username.
-> Do not blindly copy and paste.
+> The following commands use `legoisle` as the username. Adjust to your actual username.<br>
+> ***Do not blindly copy and paste.***
 
 Copy vmlinux from your build directory to your Windows user folder.
 For example,
@@ -154,8 +157,8 @@ usbipd bind -b <busid>
 to bind your Wi-Fi card to USB/IP and have it be ready to be attached to WSL2.
 
 > [!NOTE]
-> There are two ways of attaching USB devices to WSL
-> Choose one of the two options below to attach your USB Wi-Fi adapter.
+> There are two ways of attaching USB devices to WSL.<br>
+> Choose *one of the two options* below to attach your USB Wi-Fi adapter.
 
 1. Letting Windows handle it:
 

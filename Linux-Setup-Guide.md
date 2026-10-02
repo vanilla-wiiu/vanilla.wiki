@@ -40,8 +40,15 @@ In order to install the Polkit action, enter Vanilla's "Settings" screen, and pr
 While the gyroscope should work fine out of the box, you may need to add a udev rule to `/etc/udev/rules.d/70-gyro.rules` to get the gyroscope working properly.
 
 ```
+sudo nano /etc/udev/rules.d/70-gyro.rules
+```
+In `nano`, add:
+```
 SUBSYSTEM=="input", ENV{ID_INPUT_ACCELEROMETER}=="?*", TAG+="uaccess"
 ```
+
+> [!IMPORTANT]
+> Use `sudo udevadm control --reload-rules && sudo udevadm trigger` to reload and apply the udev rule.
 
 After adding the rule, the gyroscope should function.
 

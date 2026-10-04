@@ -24,17 +24,19 @@ Keep this password memorized because you will need to enter it when running Vani
 
 If you already have set a password with `passwd` before, you can skip this step.
 
-# Running from Desktop Mode
+# Running
 
-You can just open `bin/vanilla` to run Vanilla in Desktop Mode. After successfully connecting to a Wii U, activate the Gamepad action set: by default, this is done by holding the menu button (≡). This will stop Vanilla from disconnecting every time you press B, which is bound to Escape in the Desktop action set.
+Vanilla can be run from Desktop Mode, but it's far more recommended to add it to Steam and launch it from Gaming Mode. These are the trade-offs:
 
-If you've customized your button layout for Desktop Mode, just make sure your layout is appropriate for Vanilla.
+- **Home and TV buttons**: in Desktop Mode, the Steam button and the Quick Access buttons are used as the Wii U's Home and TV buttons respectively. In Gaming Mode these buttons are not available to Vanilla, so you must assign these functions to the back grip buttons if you want to use them.
+- **Quick Access**: under Gaming Mode, the Quick Access Menu can be opened like in any Steam game to quickly adjust settings, view battery status etc., while in Desktop Mode this functionality is not easily accessible.
+- **Input Difficulties**: Desktop Mode behavior quirks and default button mappings make it very tricky to use Vanilla. Workarounds are listed below, but Gaming Mode offers a much more seamless experience. Additionally, under Gaming Mode you can assign Vanilla-specific button mapping which may not be appropriate for Desktop Mode.
 
-# Running from Steam / Gaming Mode
+Overall, Vanilla works best in Gaming Mode.
 
-While it is possible to run Vanilla in Desktop Mode as described above, you may wish to add it to Steam for easier access. This section covers this process, as well as some downsides you may encounter if you do so.
+## Gaming Mode
 
-## Adding Vanilla to Steam
+### Add Vanilla to Steam
 
 1. While in Desktop Mode, open Steam.
 1. In the bottom-left corner, click "Add a Game".
@@ -45,13 +47,13 @@ While it is possible to run Vanilla in Desktop Mode as described above, you may 
 
 Vanilla will now be available in your Gaming Mode library under the "NON-STEAM" section. You can return to Gaming Mode from Desktop Mode by clicking the "Return to Gaming Mode" button on the desktop.
 
-## Gyroscope
+### Button Layout
+
+It is recommended to start with the **Gamepad with Gyro** template.
 
 The gyroscope will need to be enabled in Steam Input for Vanilla to have access to it (under "Gyro Behavior" in Steam's per-game input settings). It doesn't matter which gyroscope setting you use (e.g. "as joystick", "as mouse", etc.) because Vanilla bypasses Steam Input's emulation and accesses the sensors directly, but it needs to not be set to "None" or else they will be turned off completely.
 
-## Configuring the Home button
-
-The Wii U makes extensive use of its "Home" button, however there is no direct analog on the Steam Deck. When not using Steam (i.e. launching `bin/vanilla` directly in Desktop Mode), the STEAM button will be mapped to the Home button, however when using Steam - which will be the case most of the time - it is reserved for the Steam main menu.
+**Home button**: The Wii U makes extensive use of its "Home" button, however there is no direct analog on the Steam Deck that is available to assign, as discussed above.
 
 As such, to use the Home button in Vanilla while using Steam/Gaming Mode, it is recommended to map its keyboard key to one of the additional Back Grip buttons.
 
@@ -70,6 +72,32 @@ As such, to use the Home button in Vanilla while using Steam/Gaming Mode, it is 
 | F5            | Start/Stop Video Recording                                 |
 | F12           | Take Screenshot                                            |
 
-# Usage
-
 From here, usage should be fairly straightforward. For reference, if Vanilla prompts you for Connection setup, you will want a "Local" connection using interface "wlan0".
+
+## Desktop Mode
+
+### Virtual Keyboard Configuration
+
+Due to some quirks with how the Steam virtual keyboard works, it may not allow you to input your password when it's needed. To work around this, enable the Plasma virtual keyboard, which will open automatically whenever a virtual keyboard is needed:
+
+1. Open **System Settings**.
+1. In the left side menu, open **Keyboard**, then **Virtual Keyboard**.
+1. Near the top-right of the window, select: Show Virtual Keyboard: **With Touch and Tablet**.
+1. Select **Plasma Keyboard** from the large selection menu.
+1. Click **Apply** on the bottom-right.
+
+### Gyroscope
+
+Similar to Gaming Mode, the Gyroscope must be enabled in the button layout for Vanilla to pick it up.
+
+1. Open Steam Settings (in either Gaming Mode or Desktop Mode).
+1. In the **Controller** section, choose **Show Advanced Settings** at the bottom.
+1. Under **Non-Game Controller Layouts**, next to Desktop Layout, choose **Edit**.
+1. Under **Quick Settings By Action Set**, switch to the **Gamepad** action set.
+1. For **Gyro Behavior**, select "Gyro To Mouse" or any other option except "None". There is no need to configure any other settings, as Vanilla uses the sensor directly.
+
+### Launching Vanilla
+
+It's important to switch to the Gamepad action set before launching, because the Desktop action set interferes with Vanilla. For example, the B button is bound to Escape, which tells Vanilla to disconnect. **To switch between action sets, long-press the menu button (≡).**
+
+Simply open `bin/vanilla` using the touchscreen. From there, usage should be straightforward. When prompted for a password, tap the text box on the touchscreen and the Plasma virtual keyboard should pop up automatically.

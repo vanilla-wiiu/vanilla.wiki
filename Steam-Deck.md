@@ -49,20 +49,23 @@ Vanilla will now be available in your Gaming Mode library under the "NON-STEAM" 
 
 ### Button Layout
 
-It is recommended to start with the **Gamepad with Gyro** template.
+For the best experience, some modifications to the button layout are required.
 
 The gyroscope will need to be enabled in Steam Input for Vanilla to have access to it (under "Gyro Behavior" in Steam's per-game input settings). It doesn't matter which gyroscope setting you use (e.g. "as joystick", "as mouse", etc.) because Vanilla bypasses Steam Input's emulation and accesses the sensors directly, but it needs to not be set to "None" or else they will be turned off completely.
 
-**Home button**: The Wii U makes extensive use of its "Home" button, however there is no direct analog on the Steam Deck that is available to assign, as discussed above.
+The Home button should also be assigned to one of the back grip buttons or the trackpad.
 
-As such, to use the Home button in Vanilla while using Steam/Gaming Mode, it is recommended to map its keyboard key to one of the additional Back Grip buttons.
+Full instructions:
 
 1. Select Vanilla in your library.
 1. Towards the right, there should be a button with a game controller icon on it. Press it to enter "Controller Settings".
 1. A tutorial may appear, skip it by pressing A.
-1. In Controller Settings, toggle "Enable Back Grip Buttons" on.
-1. Set whichever one you want to map to the "H Key", the default key mapped to the "Home" button in Vanilla.
-1. For the remaining buttons, it is recommended to either clear them so they can't be mistakenly pressed, or set them to something else. Here is a list of additional keys/functions you can set them to:
+1. In Controller Settings, for "Gyro Behavior", select "Gyro To Mouse".
+1. Select "Edit Layout"
+1. In "Trackpads", under "Left Trackpad", select Behavior: "Single Button"
+1. Next to "Click", press Select, and under Keyboard map it to the "H Key", the default key mapped to the "Home" button in Vanilla.
+
+If you wish to customize your layout further (e.g. by utilizing the back grip buttons), here is a list of additional keys/functions you can set them to:
 
 | Key           | Function                                                   |
 | ------------- | ---------------------------------------------------------- |

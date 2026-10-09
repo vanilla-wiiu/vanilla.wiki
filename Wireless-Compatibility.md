@@ -49,6 +49,7 @@ Due to these factors, the community maintains a list of hardware that is known t
 | Intel            | Cannon Point-LP CNVi | ✅ [Working](https://github.com/vanilla-wiiu/vanilla/issues/494)           | Used in the Dell Latitude 7200 2-in-1 Tablet |
 | Intel            | PRO/Wireless 5100 AGN | ❌ [Not Working](/vanilla-wiiu/vanilla/discussions/38) | Used in the HP Pavilion DV7 1060ec |
 | Intel            | WiFi Link 5100 AGN | ✅ Working           | |
+| Intel            | Centrino Ultimate-N 6300 | ✅ Working     | |
 | MediaTek         | MT6761           | ❌ Not Working         | The MT6761 is an ARM SoC with built-in WiFi, the built in Wi-Fi does not have a model number. Used in a lot of cheap Android devices. |
 | MediaTek         | MT7668           |  ❌ Not Working        | Used in Amazon Fire Stick 4K first gen
 | MediaTek         | MT76x0           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/19) | Used in TP-Link Archer T2UH AC600 USB Wireless Adapter(s) and TP-Link Archer T3U Plus AC1300 USB Wireless Adapter(s) |

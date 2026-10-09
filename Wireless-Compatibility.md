@@ -50,7 +50,7 @@ Due to these factors, the community maintains a list of hardware that is known t
 | Intel            | PRO/Wireless 5100 AGN | ❌ [Not Working](/vanilla-wiiu/vanilla/discussions/38) | Used in the HP Pavilion DV7 1060ec |
 | Intel            | WiFi Link 5100 AGN | ✅ Working           | |
 | Intel            | Centrino Wireless-N 1000 | ❌ [Not Working](/vanilla-wiiu/vanilla/discussions/512) | Used in the ThinkPad X220 with this adapter |
-| Intel            | Centrino Ultimate-N 6300 | [✅ Working](/vanilla-wiiu/vanilla/discussions/511) | Used in the ThinkPad X220 ([whitelist-removed BIOS](https://www.bios-mods.com/forum/Thread-REQUEST-Lenovo-X220-8DETxxWW-Whitelist-Removal?pid=141098#pid141098)) |
+| Intel            | Centrino Ultimate-N 6300 | ✅ [Working](/vanilla-wiiu/vanilla/discussions/511) | Used in the ThinkPad X220 ([whitelist-removed BIOS](https://www.bios-mods.com/forum/Thread-REQUEST-Lenovo-X220-8DETxxWW-Whitelist-Removal?pid=141098#pid141098)) |
 | MediaTek         | MT6761           | ❌ Not Working         | The MT6761 is an ARM SoC with built-in WiFi, the built in Wi-Fi does not have a model number. Used in a lot of cheap Android devices. |
 | MediaTek         | MT7668           |  ❌ Not Working        | Used in Amazon Fire Stick 4K first gen
 | MediaTek         | MT76x0           | ✅ [Working](/vanilla-wiiu/vanilla/discussions/19) | Used in TP-Link Archer T2UH AC600 USB Wireless Adapter(s) and TP-Link Archer T3U Plus AC1300 USB Wireless Adapter(s) |

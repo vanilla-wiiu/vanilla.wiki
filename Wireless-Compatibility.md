@@ -66,7 +66,7 @@ Due to these factors, the community maintains a list of hardware that is known t
 | Qualcomm         | WCN3680          | ❌ Not Working       | Used in LG Stylo 3 Plus |
 | Qualcomm         | WCN3990          | ❌ Not Working       |Used in the Google Pixel 3a XL and the original OnePlus Nord. Hangs on "DHCP ESTABLISHED"|
 | Qualcomm         | WCN6856-102      | ❌ Not Working       |Used on the Quest 3 and Quest 3s|
-| Qualcomm         | WCN785x          | ✅ Working           | |
+| Qualcomm         | WCN785x          | ✅ Working           | Used in the Steam Frame |
 | Ralink           | RT5572           | ✅ Working           | Used in TP-Link TL-WDN3200 USB Wireless Adapter(s) |
 | Realtek          | RTL8188CE        | ❌ [Not Working](/vanilla-wiiu/vanilla/discussions/512) | Supports 802.11n, but lacks 5GHz |
 | Realtek          | RTL8188EE        | ❌ [Not Working](/vanilla-wiiu/vanilla/discussions/512) | Used in the HP Notebook (Late 2015)
@@ -79,6 +79,7 @@ Due to these factors, the community maintains a list of hardware that is known t
 | Realtek          | RTL8822BE        | ✅ [Working](/vanilla-wiiu/vanilla/discussions/18) |  |
 | Realtek          | RTL8822C         | ✅ [Working](/vanilla-wiiu/vanilla/discussions/14) | Used in the Steam Deck |
 | Realtek          | RTL8822CE        | ✅ [Working](/vanilla-wiiu/vanilla/discussions/84) | Used in the HP Chromebook 14A and the Lenovo V14/V15 G4 ABP |
+| Realtek          | RTL8832CU        | ✅ Working           | Used in the Steam Frame Wireless Adapter |
 | Realtek          | RTL8852AE        | ✅ Working           | |
 | Realtek          | RTL8852BE        | ✅ Working           | Used in the ASUS TUF Gaming B650 Plus Wifi Motherboard, TP-Link Archer TX20E PCIe Wireless Card(s) and Latitude 5440|
 | Realtek          | RTL8852CU        | ✅ Working           | Used in the TP-Link Archer TXE70UH AXE5400 USB Wireless Adapter (V1) |

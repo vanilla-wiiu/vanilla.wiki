@@ -34,6 +34,9 @@ In order to install the Polkit action, enter Vanilla's "Settings" screen, and pr
 
 # Controller gyroscope
 
+> [!IMPORTANT]
+> There is a [known issue with Ubuntu 26.04.1 LTS and possibly other distros](/vanilla-wiiu/vanilla/issues/506) where the X and Y axis are swapped. It functions fine on other, more up to date distributions (like Arch Linux), so it is likely an issue out of our control. If you are on an affected distribution, there is unfortunately not much you can do.
+
 > [!NOTE]
 > Only try this if the gyroscope does not function. Vanilla will try to automatically detect and setup the gyroscope.
 
@@ -46,9 +49,10 @@ In `nano`, add:
 ```
 SUBSYSTEM=="input", ENV{ID_INPUT_ACCELEROMETER}=="?*", TAG+="uaccess"
 ```
+Log out and back in to reload and apply udev rules.
 
-> [!IMPORTANT]
-> Use `sudo udevadm control --reload-rules && sudo udevadm trigger` to reload and apply the udev rule.
+> [!TIP]
+> Or use `sudo udevadm control --reload-rules && sudo udevadm trigger` to reload and apply the udev rule, if you do not wish to log out.
 
 After adding the rule, the gyroscope should function.
 

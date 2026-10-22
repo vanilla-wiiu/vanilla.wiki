@@ -35,7 +35,7 @@ In order to install the Polkit action, enter Vanilla's "Settings" screen, and pr
 # Controller gyroscope
 
 > [!IMPORTANT]
-> There is a [known issue with Ubuntu 26.04.1 LTS and possibly other distros](/vanilla-wiiu/vanilla/issues/506) where the X and Y axis are swapped. It functions fine on other, more up to date distributions (like Arch Linux), so it is likely an issue out of our control. If you are on an affected distribution, there is unfortunately not much you can do.
+> There is a [known issue with Ubuntu 26.04.1 LTS and possibly other distros](/vanilla-wiiu/vanilla/issues/506) where the X and Y axes are swapped. It functions fine on other, more up to date distributions (like Arch Linux), so it is likely an issue out of our control. If you are on an affected distribution, you can compile [the code from this fork](https://github.com/spicyegg234/vanilla/tree/swap-x-y-axes) that attempts to fix the axes in the code. It's unofficial but should be a good enough band-aid fix until proper input handling and remapping is made.
 
 > [!NOTE]
 > Only try this if the gyroscope does not function. Vanilla will try to automatically detect and setup the gyroscope.

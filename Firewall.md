@@ -27,3 +27,35 @@ If `vanilla-pipe` is on a separate system, you must also open these **UDP** port
 - Incoming & Outgoing
   - 51000
   - 51100
+
+# Distro-specific Instructions
+
+## NixOS
+
+If you are running NixOS, you can run the following command to temporarily open the necessary ports:
+
+```sh
+for port in 50110 50120 50121 50122 50123; do
+    sudo nixos-firewall-tool open udp "$port"
+done
+```
+
+To re-close them afterwards, run:
+
+```sh
+sudo nixos-firewall-tool reset
+```
+
+To open these ports permanently, add this to your configuration:
+
+```
+networking.firewall.interfaces."wlan0".allowedUDPPorts = [
+  50110
+  50120
+  50121
+  50122
+  50123
+];
+```
+
+Replace `wlan0` with the name of your Wi-Fi interface.

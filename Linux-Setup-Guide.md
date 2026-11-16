@@ -33,28 +33,7 @@ To solve this, Vanilla can **optionally** install a Polkit rule that allows `van
 In order to install the Polkit action, enter Vanilla's "Settings" screen, and press "Enable Root Password Skip".
 
 # Controller gyroscope
-
-> [!IMPORTANT]
-> There is a [known issue with Ubuntu 26.04.1 LTS and possibly other distros](/vanilla-wiiu/vanilla/issues/506) where the X and Y axes are swapped. It functions fine on other, more up to date distributions (like Arch Linux), so it is likely an issue out of our control. If you are on an affected distribution, you can compile [the code from this fork](https://github.com/spicyegg234/vanilla/tree/swap-x-y-axes) that attempts to fix the axes in the code. It's unofficial but should be a good enough band-aid fix until proper input handling and remapping is made.
-
-> [!NOTE]
-> Only try this if the gyroscope does not function. Vanilla will try to automatically detect and setup the gyroscope.
-
-While the gyroscope should work fine out of the box, you may need to add a udev rule to `/etc/udev/rules.d/70-gyro.rules` to get the gyroscope working properly.
-
-```
-sudo nano /etc/udev/rules.d/70-gyro.rules
-```
-In `nano`, add:
-```
-SUBSYSTEM=="input", ENV{ID_INPUT_ACCELEROMETER}=="?*", TAG+="uaccess"
-```
-Log out and back in to reload and apply udev rules.
-
-> [!TIP]
-> Or use `sudo udevadm control --reload-rules && sudo udevadm trigger` to reload and apply the udev rule, if you do not wish to log out.
-
-After adding the rule, the gyroscope should function.
+Controller gyroscopes [have their own dedicated page](https://github.com/vanilla-wiiu/vanilla/wiki/Gyroscope-Troubleshooting) on this wiki for troubleshooting.
 
 # Raspberry Pi / Orange Pi / other single-board computers
 

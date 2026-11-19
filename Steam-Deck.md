@@ -104,3 +104,15 @@ Similar to Gaming Mode, the Gyroscope must be enabled in the button layout for V
 It's important to switch to the Gamepad action set before launching, because the Desktop action set interferes with Vanilla. For example, the B button is bound to Escape, which tells Vanilla to disconnect. **To switch between action sets, long-press the menu button (≡).**
 
 Simply open `bin/vanilla` using the touchscreen. From there, usage should be straightforward. When prompted for a password, tap the text box on the touchscreen and the Plasma virtual keyboard should pop up automatically.
+
+### Stuck on syncing/pairing/connecting
+
+If you live in the US (or have a US region Wii U), the console may choose to use channel 165 (5825 MHz). This frequency is disallowed in some parts of the world, so many Wi-Fi devices, including the Steam Deck, disable it by default. This means the Steam Deck fails to see the Wii U (unless it happens to switch to another frequency that is globally allowed).
+
+To fix this, run the following command on your Steam Deck:
+
+```sh
+sudo iw reg set US
+```
+
+This will switch your Wi-Fi region to the US, allowing it to use channel 165.

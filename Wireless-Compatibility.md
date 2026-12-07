@@ -64,7 +64,7 @@ Due to these factors, the community maintains a list of hardware that is known t
 | Qualcomm         | QCNFA765         | ✅ Working           | |
 | Qualcomm         | WCN3660A         | ❌ Not Working       | Used in Samsung Galaxy Tab 4 10.1 |
 | Qualcomm         | WCN3680          | ❌ Not Working       | Used in LG Stylo 3 Plus |
-| Qualcomm         | WCN3990          | ❌ Not Working       |Used in the Google Pixel 3a XL and the original OnePlus Nord. Hangs on "DHCP ESTABLISHED"|
+| Qualcomm         | WCN3990          | ✅ [Working](https://github.com/vanilla-wiiu/vanilla/issues/481) | Works with a driver patch to the `qcacld` driver. Other chipsets that use this driver not tested yet. |
 | Qualcomm         | WCN6856-102      | ❌ Not Working       |Used on the Quest 3 and Quest 3s|
 | Qualcomm         | WCN785x          | ✅ Working           | Used in the Steam Frame |
 | Ralink           | RT5572           | ✅ Working           | Used in TP-Link TL-WDN3200 USB Wireless Adapter(s) |
